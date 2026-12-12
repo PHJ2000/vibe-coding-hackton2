@@ -1,0 +1,13 @@
+{
+  "name": "bada-busan",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node pack.cjs",
+    "test": "node --test tests/domain.cjs",
+    "test:browser": "node --test tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

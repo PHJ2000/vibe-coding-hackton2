@@ -1,242 +1,226 @@
-export const beaches = [
-  {
-    id: "haeundae",
-    name: "해운대 해수욕장",
-    region: "부산 해운대구",
-    status: "safe",
-    seaTemperature: 23.4,
-    waveHeight: 0.6,
-    windSpeed: 3.2,
-    ripCurrentRisk: "낮음",
-    jellyfishAlert: "관심",
-    safetyNotes: ["오전 10시부터 안전요원 상시 배치", "해양경찰 순찰 차량 30분 간격 운행"],
-    emergencyContacts: [
-      { type: "안전요원 본부", phone: "051-123-4567" },
-      { type: "해운대 해양경찰", phone: "112" }
+"use strict";
+(() => {
+  const beaches = [
+    {
+      id: "haeundae",
+      name: "해운대 해수욕장",
+      district: "해운대구",
+      address: "해운대해변로 264",
+      transit: "2호선 해운대역 5번 출구에서 도보 약 15분",
+      parking: "해운대해수욕장 공영주차장",
+      intro:
+        "백사장에서 동백섬 쪽으로 걷거나 구남로와 해운대 전통시장을 함께 둘러보기 좋아요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=373",
+      source: "비짓부산",
+      tags: ["산책", "도심", "야경"],
+    },
+    {
+      id: "gwangalli",
+      name: "광안리 해수욕장",
+      district: "수영구",
+      address: "광안해변로 219",
+      transit: "2호선 광안역 5번 출구에서 도보 약 13분",
+      parking: "해변 인근 공영주차장",
+      intro:
+        "광안대교가 보이는 해변이에요. 해안가 카페에 들렀다가 저녁 풍경을 즐겨 보세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=377",
+      source: "비짓부산",
+      tags: ["도심", "야경", "해양 스포츠"],
+    },
+    {
+      id: "songjeong",
+      name: "송정 해수욕장",
+      district: "해운대구",
+      address: "송정해변로 62",
+      transit: "송정해수욕장입구 정류장에서 도보 약 10분",
+      parking: "송정해수욕장 노상공영주차장",
+      intro:
+        "서핑으로 알려진 동부산 해변이에요. 모래사장과 바다를 거닐며 보드를 타는 풍경을 감상해 보세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=1356",
+      source: "비짓부산",
+      tags: ["해양 스포츠", "산책"],
+    },
+    {
+      id: "songdo",
+      name: "송도 해수욕장",
+      district: "서구",
+      address: "송도해변로 100",
+      transit: "송도해수욕장 정류장에서 도보 약 3분",
+      parking: "송도해수욕장 공영주차장",
+      intro:
+        "해변 위를 지나는 케이블카와 바다 쪽으로 뻗은 산책로가 한눈에 들어오는 서구의 해변이에요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=286",
+      source: "비짓부산",
+      tags: ["산책", "도심"],
+    },
+    {
+      id: "dadaepo-west",
+      name: "다대포 서측 해수욕장",
+      district: "사하구",
+      address: "몰운대1길 14 일대 · 몰운대 방향 오른쪽",
+      transit: "1호선 다대포해수욕장역 2번 출구에서 도보 약 8분",
+      parking: "다대포해수욕장 공영주차장",
+      intro:
+        "낙동강 하구의 너른 모래밭과 해 질 무렵 물빛이 인상적이에요. 동측과 만나는 장소를 구분해 주세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=366",
+      source: "비짓부산",
+      tags: ["산책", "노을", "자연"],
+    },
+    {
+      id: "dadaepo-east",
+      name: "다대포 동측 해수욕장",
+      district: "사하구",
+      address: "몰운대 방향 왼쪽 · 횟집 골목 뒤 동측해변",
+      transit: "1호선 다대포해수욕장역에서 몰운대 쪽으로 이동",
+      parking: null,
+      intro:
+        "바다를 향한 계단과 벤치가 있는 산책로를 따라 걸어 보세요. 약속할 땐 동측이라고 알려 주세요.",
+      url: "https://www.busan.go.kr/news/storyreport/view?dataNo=71601&gugun=Next",
+      source: "부산시보",
+      tags: ["산책", "자연"],
+    },
+    {
+      id: "ilgwang",
+      name: "일광 해수욕장",
+      district: "기장군",
+      address: "일광읍 삼성리 116-9",
+      transit: "기장군 갈맷길 1코스 안내 참고 · 일광해수욕장 재난전광판 부근",
+      parking: null,
+      intro:
+        "기장군 일광읍에 자리한 해변이에요. 금빛 모래와 완만히 휜 해안선을 따라 산책을 계획해 보세요.",
+      url: "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000309002000000",
+      source: "기장군 문화관광",
+      tags: ["산책", "자연"],
+    },
+    {
+      id: "imrang",
+      name: "임랑 해수욕장",
+      district: "기장군",
+      address: "장안읍 임랑해안길 51",
+      transit: "기장군 갈맷길 1코스 출발 지점 · 임랑해수욕장 입구",
+      parking: null,
+      intro:
+        "부산과 울산 경계 가까이, 해송과 모래사장이 나란히 이어지는 곳이에요. 임랑해맞이마을도 가까워요.",
+      url: "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000309002002000",
+      source: "기장군 문화관광",
+      tags: ["산책", "자연"],
+    },
+  ];
+  const lights =
+    "https://www.busan.go.kr/news/snsbusan05/view?curPage=1&dataNo=73640";
+  const events = [
+    {
+      id: "haeundae-light-26",
+      beach: "haeundae",
+      name: "제13회 해운대 빛축제",
+      place: "해운대해수욕장과 구남로",
+      from: "2026-11-28",
+      until: "2027-01-10",
+      info: "야간 조명 관람 · 점등 시간은 공지 확인",
+      url: lights,
+    },
+    {
+      id: "millac-26",
+      beach: "gwangalli",
+      name: "제3회 밀락 루체 페스타",
+      place: "광안리 인근 민락수변공원",
+      from: "2026-11-14",
+      until: "2027-01-10",
+      info: "민락수변공원 일대의 빛 전시 · 운영 시간 확인",
+      url: lights,
+    },
+    {
+      id: "gwangalli-drone-26",
+      beach: "gwangalli",
+      name: "광안리 드론 공연",
+      place: "광안리 해변",
+      from: "2026-12-01",
+      until: "2026-12-31",
+      weekday: 6,
+      times: [1140, 1260],
+      info: "토요일 19시·21시 예정 · 날씨와 통신 상황에 따라 변경 가능",
+      url: "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6521&menuCd=DOM_000000204012000000",
+    },
+    {
+      id: "countdown-27",
+      beach: "gwangalli",
+      name: "2027 카운트다운 부산",
+      place: "광안리 해변",
+      from: "2026-12-31",
+      until: "2026-12-31",
+      times: [1320],
+      length: 130,
+      info: "12월 31일 22시부터 다음 날 0시 10분까지 예정",
+      url: "https://www.busan.go.kr/eng/bsevents/1766345",
+    },
+  ];
+  const activities = {
+    haeundae: [
+      "구남로에서 만나기",
+      "해변 산책",
+      "전통시장 둘러보기",
+      "동백섬 쪽으로 걷기",
     ],
-    amenities: ["샤워장 5곳", "탈의실 3곳", "물놀이 용품 대여"],
-    events: [
-      {
-        name: "해운대 모래축제",
-        date: "6월 15일 - 6월 23일",
-        description: "샌드 보딩 체험, 야간 라이브 공연, 드론 라이트 쇼"
-      },
-      {
-        name: "썸머 무비 나이트",
-        date: "7월 매주 토요일",
-        description: "해변에서 즐기는 야외 영화 상영"
-      }
+    gwangalli: [
+      "광안대교 사진 남기기",
+      "바다 앞 카페",
+      "해양 스포츠 운영 문의",
+      "저녁 바다 산책",
     ],
-    buddyPosts: [
-      {
-        title: "새벽 서핑 같이 하실 분",
-        author: "연구원 김민수",
-        message: "06:00 입수 예정, 장비 대여 가능, 초보 환영"
-      },
-      {
-        title: "야간 피크닉 팀 모집",
-        author: "부산살아요",
-        message: "저녁 7시 모래사장, 간단한 보드게임 함께해요"
-      }
+    songjeong: ["해변 따라 걷기", "서핑 강습 일정 문의", "서핑 풍경 감상"],
+    songdo: [
+      "바다 산책로 걷기",
+      "해상 케이블카 운영 확인",
+      "해변에서 사진 찍기",
     ],
-    sports: [
-      {
-        name: "스탠드업 패들보드",
-        difficulty: "초급",
-        contact: "해운대 워터클럽 051-345-9876"
-      },
-      {
-        name: "바나나보트",
-        difficulty: "가족형",
-        contact: "썸머웨이브 051-781-2234"
-      }
-    ],
-    personalizedTips: [
-      "일출 시간은 오전 5시 15분. 일찍 방문하면 한적한 분위기를 즐길 수 있어요.",
-      "해운대 전통시장과 연계한 먹거리 투어를 추천합니다."
-    ]
-  },
-  {
-    id: "gwangalli",
-    name: "광안리 해수욕장",
-    region: "부산 수영구",
-    status: "caution",
-    seaTemperature: 22.1,
-    waveHeight: 1.1,
-    windSpeed: 5.6,
-    ripCurrentRisk: "중간",
-    jellyfishAlert: "주의",
-    safetyNotes: [
-      "오후 2시 이후 파고 증가 예상",
-      "광안대교 인근 구역 출입 제한: 드론 촬영 행사"
-    ],
-    emergencyContacts: [
-      { type: "안내 센터", phone: "051-765-4321" },
-      { type: "수영구청 재난 상황실", phone: "051-610-4000" }
-    ],
-    amenities: ["무장애 데크 산책로", "반려견 동반 구역", "무료 공공 와이파이"],
-    events: [
-      {
-        name: "광안리 드론 라이트 쇼",
-        date: "상시 주말",
-        description: "국내 최대 규모의 정기 드론 불빛 공연"
-      },
-      {
-        name: "비치 클린업 데이",
-        date: "6월 29일",
-        description: "시민 참여형 해변 정화 캠페인"
-      }
-    ],
-    buddyPosts: [
-      {
-        title: "야경 촬영 크루 구합니다",
-        author: "사진가 최지훈",
-        message: "삼각대 공유 가능, 20시 광안대교 앞 집결"
-      },
-      {
-        title: "비치 발리볼 팀",
-        author: "광안리주민",
-        message: "매주 수/금 19시 연습, 초보 환영"
-      }
-    ],
-    sports: [
-      {
-        name: "요트 세일링 체험",
-        difficulty: "체험형",
-        contact: "광안리 요트투어 051-555-4412"
-      },
-      {
-        name: "카약 나이트 투어",
-        difficulty: "초중급",
-        contact: "문탠로드 카약 051-889-7771"
-      }
-    ],
-    personalizedTips: [
-      "야경 명소로 유명한 만큼, 삼각대와 망원 렌즈를 준비하면 좋아요.",
-      "광안리 해변로 카페 거리에서 야간 라이브 공연을 즐겨보세요."
-    ]
-  },
-  {
-    id: "songjeong",
-    name: "송정 해수욕장",
-    region: "부산 해운대구",
-    status: "safe",
-    seaTemperature: 21.7,
-    waveHeight: 0.8,
-    windSpeed: 4.0,
-    ripCurrentRisk: "낮음",
-    jellyfishAlert: "관심",
-    safetyNotes: [
-      "송정포구 인근 야간 취사 금지",
-      "서핑 강습 구역과 일반 물놀이 구역이 분리되어 있어요"
-    ],
-    emergencyContacts: [
-      { type: "송정 안전센터", phone: "051-123-1109" },
-      { type: "해운대구청 관광과", phone: "051-749-7641" }
-    ],
-    amenities: ["서핑 보드 렌탈샵 다수", "주차장 실시간 잔여석 안내", "캠핑 가능 구역"],
-    events: [
-      {
-        name: "송정 서핑 페스티벌",
-        date: "7월 6일 - 7월 7일",
-        description: "서핑 대회, 보드 시연, 해양 안전 워크숍"
-      },
-      {
-        name: "해변 요가 클래스",
-        date: "매주 일요일 08:00",
-        description: "현지 요가 강사와 함께 하는 모닝 요가"
-      }
-    ],
-    buddyPosts: [
-      {
-        title: "초보 서핑 클래스 같이 들을 분",
-        author: "서핑입문자",
-        message: "10시 강습, 장비 대여 포함, 3명 모집"
-      },
-      {
-        title: "드론 촬영 협업",
-        author: "콘텐츠제작자",
-        message: "서핑 영상 함께 제작하실 분 연락주세요"
-      }
-    ],
-    sports: [
-      {
-        name: "서핑 강습",
-        difficulty: "초중급",
-        contact: "송정서프스쿨 051-123-9090"
-      },
-      {
-        name: "프리다이빙 체험",
-        difficulty: "중급",
-        contact: "딥블루다이브 051-333-8880"
-      }
-    ],
-    personalizedTips: [
-      "물때 확인 후 방문하면 더 좋은 파도를 만날 수 있어요.",
-      "송정포구 횟집 거리에서 신선한 해산물을 맛보세요."
-    ]
-  }
-];
-
-export const featuredEvents = [
-  {
-    beachId: "haeundae",
-    title: "해운대 해양안전 캠프",
-    date: "6월 18일",
-    description: "해양경찰과 함께하는 안전 체험 프로그램",
-    tags: ["가족", "체험"]
-  },
-  {
-    beachId: "gwangalli",
-    title: "비치 요가 & 명상",
-    date: "6월 25일",
-    description: "해질녘 광안리에서 즐기는 웰니스 프로그램",
-    tags: ["웰니스", "무료"]
-  },
-  {
-    beachId: "songjeong",
-    title: "서핑 입문 원데이 클래스",
-    date: "6월 21일",
-    description: "전문 강사진과 함께 안전한 서핑 체험",
-    tags: ["서핑", "초보환영"]
-  }
-];
-
-export const buddyBoardPosts = [
-  {
-    title: "해양 쓰레기 줍깅 번개",
-    beach: "해운대",
-    time: "6월 16일 09:00",
-    message: "함께 쓰레기 줍고 브런치하실 분 모집해요",
-    tags: ["환경", "봉사"]
-  },
-  {
-    title: "비치 사운드 피크닉",
-    beach: "광안리",
-    time: "6월 22일 18:30",
-    message: "감성 플레이리스트 공유하면서 피크닉 해요",
-    tags: ["음악", "피크닉"]
-  },
-  {
-    title: "프리다이빙 버디",
-    beach: "송정",
-    time: "6월 29일 07:30",
-    message: "안전한 버디 다이빙 함께 하실 분 연락주세요",
-    tags: ["다이빙", "중급"]
-  }
-];
-
-export const marineSportsGuides = [
-  {
-    title: "부산 서핑 레벨 가이드",
-    description: "파도 크기와 수온에 따라 입문 · 중급 · 상급 포인트를 확인하세요."
-  },
-  {
-    title: "패들보드 안전 수칙",
-    description: "구명조끼 착용, 기상 체크, 리쉬 스트랩 확인은 필수!"
-  },
-  {
-    title: "야간 해변 활동 체크리스트",
-    description: "야간 조명 위치, CCTV 구간, 경찰 순찰 시간표를 확인하세요."
-  }
-];
+    "dadaepo-west": ["모래밭 산책", "낙동강 하구 바라보기", "노을 사진 남기기"],
+    "dadaepo-east": ["동측 조형물 찾기", "해안 산책로 걷기", "벤치에서 쉬기"],
+    ilgwang: ["해변 산책", "갈맷길 구간 확인", "바다 앞 휴식"],
+    imrang: ["해맞이마을 들르기", "해송과 모래밭 산책", "갈맷길 시작점 찾기"],
+  };
+  const ideas = [
+    {
+      title: "광안리 저녁 산책",
+      label: "저녁 바다",
+      id: "gwangalli",
+      steps: [
+        [1010, 50, "바다 앞 카페"],
+        [1080, 50, "해변 따라 걷기"],
+        [1160, 25, "광안대교 야경 사진"],
+      ],
+    },
+    {
+      title: "다대포 두 해변 산책",
+      label: "한적한 오후",
+      id: "dadaepo-east",
+      steps: [
+        [820, 60, "동측 해안 산책로"],
+        [920, 45, "휴식과 간식"],
+        [1005, 60, "서측 모래밭 걷기", "dadaepo-west"],
+      ],
+    },
+    {
+      title: "해운대와 송정의 하루",
+      label: "동부산 하루",
+      id: "haeundae",
+      steps: [
+        [625, 70, "구남로와 해변 걷기"],
+        [720, 70, "전통시장 점심"],
+        [875, 90, "송정 바다 구경", "songjeong"],
+      ],
+    },
+  ];
+  const links = {
+    festival: "https://www.busan.go.kr/eng/bsevents",
+    city: "https://www.data.go.kr/data/15043252/fileData.do",
+    trails:
+      "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000301002002002",
+    safety:
+      "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=summerWaterPlay&menuSn=4",
+    sea: "https://www.weather.go.kr/w/forecast/ocean.do",
+    warning: "https://www.weather.go.kr/w/weather/warning/status.do",
+    rip: "https://www.weather.go.kr/w/forecast/ocean/ripcurrent.do",
+    drone: "https://www.gwangallimdrone.co.kr/",
+  };
+  globalThis.Bada = { beaches, events, activities, ideas, links };
+})();

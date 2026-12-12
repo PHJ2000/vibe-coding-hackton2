@@ -1,94 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>해수욕장 종합 정보 - 안전하고 즐거운 바다 여행</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero">
-      <div class="hero__overlay"></div>
-      <div class="hero__content">
-        <h1>부산 해수욕장 종합 정보 허브</h1>
-        <p>
-          실시간 기상과 안전 정보부터, 주변 행사와 해양 스포츠까지.<br />
-          바다를 더 안전하고 재미있게 즐길 수 있는 모든 정보를 한 번에 확인하세요!
-        </p>
-        <div class="hero__actions">
-          <input
-            type="search"
-            id="searchInput"
-            placeholder="해수욕장 이름 또는 지역으로 검색"
-            aria-label="해수욕장 검색"
-          />
-          <div class="chip-group" role="group" aria-label="안전 필터">
-            <button class="chip active" data-filter="all">전체</button>
-            <button class="chip" data-filter="safe">안전</button>
-            <button class="chip" data-filter="caution">주의</button>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <main class="layout">
-      <section class="panel" aria-label="해수욕장 목록">
-        <h2>오늘의 추천 해수욕장</h2>
-        <ul id="beachList" class="beach-list"></ul>
-        <p class="panel__hint">
-          안전 요원 배치, 해파리 출몰, 이안류 경보 등 꼭 알아야 할 안전 정보는
-          <strong>안전 인포 카드</strong>에서 확인할 수 있어요.
-        </p>
-      </section>
-
-      <section class="panel" aria-label="해수욕장 상세 정보">
-        <div id="detailView" class="detail">
-          <div class="empty-state">
-            <h3>해수욕장을 선택해 주세요</h3>
-            <p>
-              왼쪽 목록에서 해수욕장을 선택하면 실시간 기상, 안전, 행사 정보를
-              확인할 수 있습니다.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <section class="info-grid">
-      <article class="card" id="eventHighlights">
-        <h3>주요 행사 & 축제</h3>
-        <ul class="event-list"></ul>
-      </article>
-      <article class="card" id="buddyBoard">
-        <h3>같이 놀 사람 찾기</h3>
-        <ul class="buddy-list"></ul>
-      </article>
-      <article class="card" id="sportsInfo">
-        <h3>해양 스포츠 가이드</h3>
-        <ul class="sports-list"></ul>
-      </article>
-      <article class="card" id="personalTips">
-        <h3>맞춤 추천</h3>
-        <p class="personal-message">
-          즐겨찾기한 해수욕장이 아직 없어요. 마음에 드는 해수욕장을 즐겨찾기해 보세요!
-        </p>
-        <ul class="personal-list"></ul>
-      </article>
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f6f5ef">
+ <meta name="referrer" content="no-referrer">
+ <title>바다약속 · 부산 해변 여행 수첩</title>
+ <link rel="icon" href="data/mark.svg">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+ <div class="head">
+  <button id="home"><img src="data/mark.svg" alt="" width="40" height="40"><span>바다약속</span></button>
+  <small>부산 해변 여행 수첩</small>
+  <div class="nav">
+   <span id="saved"></span>
+   <button id="library" data-icon="book"><span>내 여행</span></button>
+   <button id="tools" data-icon="file"><span>저장·열기</span></button>
+   <button class="primary" id="invite" data-icon="share"><span>초대장</span></button>
+  </div>
+ </div>
+</header>
+<div class="alert" id="conflict" hidden role="status"></div>
+<main>
+ <div id="browse">
+  <section class="banner">
+    <svg viewBox="0 0 740 235" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <rect width="740" height="235" fill="#faebcd"/>
+      <circle cx="586" cy="110" r="70" fill="#ef7849"/>
+      <path d="M252 155Q332 133 369 105Q408 76 441 97L493 137L521 122L565 154L595 134L648 156Q679 104 740 120V205H252Z" fill="#9ecbbb"/>
+      <path d="M263 168L383 152 436 119 491 161 525 156 564 141 594 178 688 142 740 133V192H263Z" fill="#4c9988"/>
+      <g fill="none" stroke="#163e40">
+        <path d="M403 128L770 105M494 90V183M659 57v114" stroke-width="7"/>
+        <path d="M403 128Q469 114 494 90Q551 171 659 57Q696 100 773 105" stroke-width="3"/>
+        <path d="M512 108v13m16-5v6m44-3v2m15-10v8m18-18v16m18-30v29m17-41v37m35-41v43m17-28v26m17-18v16m17-11v10M456 114v15m20-27v24" stroke-width="2"/>
+      </g>
+      <path d="M102 198Q331 153 426 163T740 154V235H68Z" fill="#088581"/>
+      <path d="M190 204Q258 173 375 187T621 175T740 184V235H146Z" fill="#05695f"/>
+      <path d="M144 217Q283 183 379 210T568 203T740 200V235H146Z" fill="#104b4b"/>
+      <path d="M260 211Q340 171 442 206M518 192q45-4 85-16t111-3M588 220q48-22 112-9" fill="none" stroke="#ddeac8" stroke-width="3"/>
+      <path d="M440 153H380L434 67Z" fill="#fffdf0"/><path d="M444 87l33 62h-32Z" fill="#ffae49"/>
+      <path d="M365 157h118l-24 21h-65Z" fill="#173b41"/>
+      <g fill="none" stroke-width="3.5" stroke="#234847" stroke-linecap="round">
+        <path d="M414 35q12-3 20 5 6-11 20-12m7 31q12-2 17 4 6-9 16-8m156-19q12-2 16 4 7-11 15-10"/>
+      </g>
+      <path d="M0 0H320Q268 93 293 147T388 235H0Z" fill="#faebcd"/>
+      <g stroke="#fff4d5" stroke-width="5" fill="none" stroke-linecap="round"><path d="M502 59h60m-33 10h64m92 5h40M327 82h44"/></g>
+    </svg>
+    <div class="copy">
+      <span>BUSAN &nbsp; · &nbsp; DAY TRIP</span>
+      <h1>오늘은 어느 바다로<br>떠나 볼까요?</h1>
+      <p>해변을 골라 하루를 짜 보세요.</p>
+    </div>
+  </section>
+  <nav class="tabs" aria-label="여행 탐색">
+    <button id="places" aria-pressed="true">해변 찾기</button>
+    <button id="events" aria-pressed="false">날짜별 행사 <span id="eventCount"></span></button>
+    <button id="ideas" aria-pressed="false">추천 코스</button>
+  </nav>
+  <section id="explore" aria-label="해변 찾기">
+   <div class="search">
+    <label><i data-icon="search"></i><input id="query" type="search" placeholder="해변이나 지역 검색" aria-label="해변이나 지역 검색"></label>
+    <button id="hearts" aria-pressed="false" data-icon="heart">찜</button>
+   </div>
+   <div id="themes" class="chips"></div>
+   <div id="cards"></div>
+  </section>
+  <section id="options" hidden aria-label="추천 코스와 행사"></section>
+  <div class="notice">
+    <strong>방문 전 확인</strong>
+    <p>해변 운영과 입수 통제는 현장 안내를 따르세요. 교통편과 행사 운영도 출발 전에 다시 확인하세요.</p>
+    <div class="external" id="official"></div>
+  </div>
+ </div>
+ <aside id="planner">
+   <div class="paper">
+    <section class="planHead">
+     <div class="row label">
+       <span id="dateLabel"></span>
+       <button id="editPlan" aria-label="여행 이름, 날짜와 만날 곳 설정" data-icon="pen">수정</button>
+     </div>
+     <h2 id="name"></h2>
+     <div id="meeting"></div>
+     <div class="row countRow">
+      <label class="date"><input id="day" type="date" aria-label="여행 날짜" min="2000-01-01" max="2099-12-31"></label>
+      <button class="party" id="guests" data-icon="users"><span id="people"></span></button>
+     </div>
     </section>
-
-    <footer class="footer">
-      <p>
-        데이터 출처: 부산시 해양 기상 관측소 · 해양수산부 안전해 서비스 · 지역 관광 정보
-      </p>
-      <p>© 2024 부산 해수욕장 파트너스</p>
-    </footer>
-
-    <script type="module" src="scripts/app.js"></script>
-  </body>
+    <div class="timeline">
+     <div class="row"><h3>나의 하루 <span id="count"></span></h3>
+       <button id="undo" aria-label="직전 변경 취소" data-icon="undo"></button>
+       <button id="append" class="addSmall" data-icon="plus">직접 추가</button>
+     </div>
+     <ol id="steps"></ol>
+     <div id="blank">
+       <div class="emptyArt" data-icon="route"></div>
+       <strong>첫 번째 목적지를 골라 주세요</strong>
+       <p>해변의 + 버튼을 누르거나<br>추천 코스로 시작할 수 있어요.</p>
+       <button id="startIdea">추천 코스 보기</button>
+     </div>
+    </div>
+    <div class="totals">
+      <div class="row"><span>예상 경비</span><strong id="sum"></strong></div>
+      <div class="row"><span id="howMany"></span><b id="split"></b></div>
+      <div class="row planActions">
+       <button id="calendar" data-icon="calendar">달력 저장</button>
+       <button id="share" class="primary" data-icon="share">초대장 만들기</button>
+      </div>
+    </div>
+   </div>
+   <p class="tiny">한국 시각 기준 · 이동 시간은 직접 확보해 주세요.</p>
+ </aside>
+</main>
+<footer><span>바다약속 &nbsp; 1.0</span><button id="about">자료 출처 · 개인정보</button></footer>
+<div id="mobile">
+ <button id="toPlaces" data-icon="search" aria-pressed="true">탐색</button>
+ <button id="toPlan" data-icon="route" aria-pressed="false">내 일정 <span id="mobileCount"></span></button>
+ <button id="toInvite" data-icon="share">초대장</button>
+</div>
+<dialog id="modal" aria-labelledby="heading">
+ <div class="row bar"><h2 id="heading"></h2><button id="close" aria-label="닫기" data-icon="close"></button></div>
+ <section id="body"></section>
+ <p role="alert" id="error" hidden></p>
+</dialog>
+<p id="toast" hidden role="status"></p>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<noscript>브라우저에서 JavaScript를 켜 주세요.</noscript>
+<script src="data/beachData.js"></script>
+<script src="scripts/plan.js"></script>
+<script src="scripts/art.js"></script>
+<script src="scripts/app.js"></script>
+</body>
 </html>
