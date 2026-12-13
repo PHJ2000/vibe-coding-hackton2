@@ -2,6 +2,10 @@
 
 하루에 들를 부산 해변을 고르고, 만날 장소와 시간표를 정한 다음 동행자에게 보낼 초대장을 만듭니다. 서버 가입, 결제, 외부 지도 키 없이 사용할 수 있습니다. 직접 그린 해변 그림을 포함해 실행에 필요한 파일은 모두 저장소에 있습니다.
 
+**[설치 없이 바다약속 열기 · BadaBusan.html](portable/BadaBusan.html)** · 85 KiB
+
+GitHub 파일 화면에서 **Download raw file**을 눌러 저장하고 브라우저로 여세요. 기기 저장소를 지우거나 파일을 옮기기 전에는 개인 백업을 따로 받으세요. [SHA-256](portable/SHA256SUMS.txt)으로 파일을 확인할 수 있습니다.
+
 ## 첫 여행 만들기
 
 - `index.html`을 최신 브라우저로 열거나 아래 명령으로 만든 `dist/BadaBusan.html` 한 파일을 엽니다. 오프라인에서도 검색, 일정 작성, 파일 저장과 인쇄가 됩니다. 외부 안내와 링크 공유에는 연결이 필요합니다.
@@ -29,15 +33,19 @@
 
 ## 개발 및 배포
 
-실행에는 정적 파일만 필요합니다. 개발과 검증에는 Node.js 22와 npm, Chrome 또는 Chromium을 사용합니다.
+실행에는 정적 파일만 필요합니다. 개발과 검증에는 Node.js 22와 npm, Playwright을 사용합니다.
 
 ```sh
 npm ci
 npm test
 npm run build
-npx playwright install chromium
+npx playwright install chromium firefox webkit
 npm run test:browser
+ENGINE=firefox npm run test:browser
+ENGINE=webkit npm run test:browser
 BADA_BUNDLE=1 npm run test:browser
+BADA_BUNDLE=1 ENGINE=firefox npm run test:browser
+BADA_BUNDLE=1 ENGINE=webkit npm run test:browser
 ```
 
 설치된 Chrome은 `PLAYWRIGHT_CHANNEL=chrome`으로 선택할 수 있습니다. 브라우저 검사는 로컬 임시 서버, 격리된 브라우저 저장소와 모의 클립보드를 사용합니다. 배포할 때는 별도 HTTPS 출처에 `dist/BadaBusan.html`을 `index.html`로 올리거나 원본 `index.html`, `styles.css`, `data/`와 `scripts/`를 함께 올리세요. 외부 분석 스크립트를 추가하지 마세요. 같은 출처의 스크립트는 수첩 데이터에 접근할 수 있습니다.
@@ -48,3 +56,9 @@ BADA_BUNDLE=1 npm run test:browser
 - 2026년 12월 12일에 [해운대와 민락 일대 빛 행사](https://www.busan.go.kr/news/snsbusan05/view?curPage=1&dataNo=73640), [광안리 공연](https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6521&menuCd=DOM_000000204012000000), [수영구 일정](https://www.suyeong.go.kr/board/view.suyeong?boardId=BBS_0000287&categoryCode1=suyeong&dataSid=209249&menuCd=DOM_000000103001011000&startPage=1&type=calendar), [부산 카운트다운](https://www.busan.go.kr/eng/bsevents/1766345)을 확인했습니다. 일부 일정만 수록하며 변경과 취소는 자동 반영되지 않습니다. 방문 전 주최 측 공지를 확인하세요.
 - [기상청 해상 예보](https://www.weather.go.kr/w/forecast/ocean.do)와 [국민안전24 물놀이 행동요령](https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=summerWaterPlay&menuSn=4)을 확인하고 해변의 현장 통제와 안내에 따르세요. 이 서비스는 입수 가능 여부를 판단하지 않습니다.
 - 행사 추가 시 `data/beachData.js`에서 기존 ID와 기록은 유지하고 새 ID, 적용 일자, 필요 시 요일과 공연 시작 시각, 출처 링크를 입력합니다. 위 검사를 다시 실행하고 HTML을 다시 빌드하세요.
+
+## 단일 파일 확인
+
+`portable` 폴더에서 `sha256sum -c SHA256SUMS.txt`를 실행합니다. macOS에서는 `shasum -a 256 -c SHA256SUMS.txt`를 사용할 수 있습니다. Windows PowerShell에서는 `Get-FileHash .\BadaBusan.html -Algorithm SHA256`의 결과를 대조하세요.
+
+소스를 바꿨다면 위의 개발 환경을 준비한 뒤 저장소 루트에서 `npm run build`로 다시 만드세요. 새 `dist/BadaBusan.html`을 점검한 다음 배포용 파일과 체크섬을 함께 갱신합니다.

@@ -1,6 +1,9 @@
 const { test, before, after } = require("node:test");
 const assert = require("node:assert/strict");
-const { chromium } = require("playwright");
+const { chromium, firefox, webkit } = require("playwright");
+const engineName = process.env.ENGINE || "chromium";
+const browserType = [chromium, firefox, webkit].find((b) => b.name() === engineName);
+if (!browserType) throw Error("ENGINE must be chromium, firefox or webkit");
 const { pathToFileURL } = require("node:url");
 const path = require("node:path"),
   fs = require("node:fs/promises");
@@ -18,8 +21,8 @@ const allowed = [
   "data/mark.svg",
 ];
 before(async () => {
-  browser = await chromium.launch({
-    channel: process.env.PLAYWRIGHT_CHANNEL || undefined,
+  browser = await browserType.launch({
+    channel: engineName === "chromium" ? process.env.PLAYWRIGHT_CHANNEL : undefined,
   });
   server = http.createServer(async (req, res) => {
     const item = req.url === "/" ? "index.html" : req.url.slice(1);
@@ -67,7 +70,7 @@ const scenario = (name, run, width = 1280) =>
       if (!req.url().startsWith(url) && !req.url().startsWith("file:"))
         errors.push("외부 요청");
     });
-    page.setDefaultTimeout(3500);
+    page.setDefaultTimeout(9000);
     try {
       await run(page, context);
       assert.deepEqual(errors, []);

@@ -1,0 +1,3401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#f6f5ef">
+ <meta name="referrer" content="no-referrer">
+ <title>바다약속 · 부산 해변 여행 수첩</title>
+ <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTUiIGZpbGw9IiMwNzU2NGUiLz48Y2lyY2xlIGN4PSIzMSIgY3k9IjE0IiByPSI2LjUiIGZpbGw9IiNmZmFmNWUiLz48cGF0aCBkPSJNOCAyN1ExOSAyNCAyMiA5TDIzIDI3Wk0yNSAxOWw5IDhoLTlaTTggMzBoMzJsLTYgN0gxNVoiIGZpbGw9IiNmZmY3ZGUiLz48L3N2Zz4K">
+ <style>:root {
+  --ink: #142f31;
+  --green: #07564e;
+  --mint: #e3f0e9;
+  --pale: #f6f5ef;
+  --dim: #616b65;
+  --line: #dedfd5;
+  --orange: #f47746;
+  --warm: #b83e1c;
+  --serif: "Noto Serif KR", "Batang", "AppleMyungjo", serif;
+  background: var(--pale);
+  color: var(--ink);
+  font:
+    15px/1.56 "Noto Sans KR",
+    system-ui,
+    "Malgun Gothic",
+    sans-serif;
+  letter-spacing: -0.023em;
+  accent-color: var(--green);
+}
+* {
+  box-sizing: border-box;
+}
+[hidden],
+#mobile {
+  display: none !important;
+}
+body,
+h1,
+h2,
+h3,
+p,
+ol {
+  margin: 0;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+  letter-spacing: inherit;
+}
+button,
+a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 630;
+  line-height: 1.35;
+}
+button {
+  padding: 0 13px;
+  min-height: 41px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  cursor: pointer;
+  background: white;
+}
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+button:disabled {
+  opacity: 0.47;
+  cursor: default;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 4px;
+  margin-right: 12px;
+  gap: 3px;
+}
+button svg,
+a svg,
+i svg,
+.emptyArt svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+a svg {
+  width: 15px;
+  height: 15px;
+}
+:focus-visible {
+  outline: 3px solid #0777ca;
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.045em;
+}
+h2 {
+  font-size: 21px;
+}
+h3 {
+  font-size: 17px;
+}
+.primary {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+.head,
+main,
+footer {
+  width: 94%;
+  max-width: 1230px;
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+.head,
+.nav,
+.row,
+.tabs,
+.search,
+.search label,
+.chips,
+.external,
+footer,
+.intro,
+.entry,
+.guest,
+.stop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.head {
+  padding: 16px 0;
+  gap: 14px;
+}
+#home {
+  font-size: 23px;
+  letter-spacing: -0.065em;
+  font-weight: 820;
+  color: var(--green);
+  padding: 0;
+  gap: 10px;
+  border: 0;
+  background: none;
+}
+.head > small {
+  font-size: 13px;
+  font-weight: 550;
+  color: #5c675f;
+  margin-top: 4px;
+}
+.nav {
+  margin-left: auto;
+}
+#saved {
+  font-size: 12px;
+  color: var(--dim);
+  margin-right: 10px;
+}
+.nav button {
+  font-size: 14px;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 402px;
+  align-items: start;
+  gap: 28px;
+  padding: 27px 0 45px;
+}
+#browse {
+  min-width: 0;
+}
+.banner {
+  background: #faebcd;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.banner > svg {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  left: auto;
+  right: 0;
+}
+.copy {
+  padding: 29px 32px 32px;
+}
+.copy span,
+.label {
+  font-size: 12px;
+  letter-spacing: 0.17em;
+  font-weight: 750;
+}
+.copy span {
+  color: #a43c21;
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 780;
+  font-size: clamp(28px, 2.7vw, 40px);
+  letter-spacing: -0.065em;
+  line-height: 1.28;
+  margin: 12px 0 14px;
+}
+.copy p {
+  word-break: keep-all;
+  text-wrap: balance;
+  font-size: 14px;
+  color: #4c503f;
+  font-weight: 550;
+}
+.tabs {
+  margin: 15px 0 19px;
+  border-bottom: 1px solid #d4d9cb;
+  gap: 23px;
+}
+.tabs button {
+  background: none;
+  padding: 0 3px;
+  border: 0;
+  border-radius: 0;
+  min-height: 54px;
+  font-size: 16px;
+  color: #63706b;
+  position: relative;
+}
+.tabs button[aria-pressed="true"] {
+  color: var(--green);
+  font-weight: 740;
+}
+.tabs button[aria-pressed="true"]::after {
+  position: absolute;
+  content: "";
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  border-radius: 5px;
+}
+#eventCount {
+  font-size: 12px;
+  color: var(--green);
+  background: #d9e8dd;
+  border-radius: 20px;
+  padding: 2px 7px;
+}
+.search label {
+  flex: 1;
+  height: 45px;
+  background: white;
+  border: 1px solid #d7dcd0;
+  border-radius: 12px;
+  padding: 0 14px;
+  color: var(--dim);
+}
+.search i {
+  display: flex;
+}
+.search input {
+  width: 100%;
+  height: 40px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+}
+.search label:focus-within {
+  outline: 2px solid #066aba;
+}
+.search input:focus {
+  outline: none;
+}
+.search input::placeholder {
+  color: #66736c;
+}
+#hearts {
+  min-height: 45px;
+  color: #475755;
+  padding: 0 17px;
+}
+#hearts[aria-pressed="true"],
+.heart[aria-pressed="true"] {
+  color: #ba4224;
+}
+#hearts[aria-pressed="true"] svg,
+.heart[aria-pressed="true"] svg {
+  fill: #f47850;
+}
+.chips {
+  margin: 13px 0 18px;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.chips button {
+  background: transparent;
+  color: #465951;
+  min-height: 34px;
+  font-size: 13px;
+  padding: 0 13px;
+  border-radius: 23px;
+  border-color: #cdd4c9;
+}
+.chips button[aria-pressed="true"] {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+#cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+.card,
+.option {
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: white;
+  position: relative;
+}
+.card {
+  padding: 15px 16px 11px;
+}
+.detail {
+  max-width: calc(100% - 28px);
+  border: 0;
+  padding: 0;
+  justify-content: flex-start;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  background: none;
+}
+.stamp {
+  flex-shrink: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: 13px;
+  width: 72px;
+  height: 66px;
+}
+.stamp svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  stroke: none;
+}
+.detail small {
+  display: block;
+  color: var(--dim);
+  font-size: 13px;
+  font-weight: 510;
+  margin-bottom: 5px;
+}
+.detail strong {
+  font-size: 17px;
+  letter-spacing: -0.041em;
+  color: var(--ink);
+  font-weight: 730;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: white;
+  border: 0;
+  color: #65736d;
+  min-height: 34px;
+  width: 34px;
+  padding: 0;
+}
+.cardBottom {
+  justify-content: space-between;
+  margin-top: 9px;
+}
+.cardBottom > span {
+  color: #53675f;
+  font-size: 13px;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.add {
+  min-height: 34px;
+  width: 36px;
+  background: var(--mint);
+  border: 0;
+  color: var(--green);
+  padding: 0;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.add svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+.empty {
+  grid-column: 1/-1;
+  display: grid;
+  place-items: center;
+  padding: 45px;
+  gap: 12px;
+}
+.notice {
+  padding: 22px 8px 0;
+  margin-top: 23px;
+  border-top: 1px solid var(--line);
+}
+.notice p {
+  font-size: 14px;
+  color: var(--dim);
+  margin: 4px 0 10px;
+}
+.external {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.external a {
+  font-size: 13px;
+  min-height: 32px;
+}
+#planner {
+  position: sticky;
+  top: 14px;
+}
+.paper {
+  border-radius: 22px;
+  background: white;
+  border: 1px solid #d8dfd5;
+  box-shadow: 0 6px 30px #24332308;
+  overflow: hidden;
+}
+.planHead {
+  padding: 20px 24px 24px;
+  background: #084e48;
+  color: white;
+  position: relative;
+}
+.planHead::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: radial-gradient(
+      circle at 8px 9px,
+      white 0,
+      white 6px,
+      transparent 6.5px
+    )
+    repeat-x;
+  background-size: 16px 10px;
+}
+.label {
+  color: #ffde97;
+  justify-content: space-between;
+  letter-spacing: 0.085em;
+}
+.planHead button,
+.planHead input {
+  background: none;
+  color: white;
+  border: none;
+  padding: 0;
+}
+.planHead button:focus-visible,
+.planHead input:focus-visible {
+  outline-color: #fcda8c;
+}
+#editPlan {
+  font-size: 13px;
+  font-weight: 520;
+  min-height: 33px;
+}
+#editPlan svg {
+  width: 15px;
+  height: 15px;
+}
+#name {
+  font-size: 26px;
+  line-height: 1.35;
+  letter-spacing: -0.05em;
+  overflow-wrap: anywhere;
+  margin: 9px 0 3px;
+}
+#meeting button {
+  color: #e0f3e9;
+  text-align: left;
+  overflow-wrap: anywhere;
+  justify-content: flex-start;
+  font-size: 14px;
+  font-weight: 520;
+  min-height: 34px;
+}
+#meeting svg {
+  width: 16px;
+  height: 16px;
+}
+.countRow {
+  border-top: 1px solid #ffffff30;
+  margin-top: 15px;
+  padding-top: 13px;
+  justify-content: space-between;
+}
+.date input {
+  font-size: 15px;
+  letter-spacing: 0;
+  color-scheme: dark;
+  font-weight: 600;
+  min-height: 39px;
+  max-width: 178px;
+  cursor: pointer;
+}
+.date input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+.countRow .party {
+  padding: 0 11px;
+  min-height: 35px;
+  border: 1px solid #ffffff49;
+  background: #ffffff0e;
+  font-size: 13px;
+}
+.timeline {
+  padding: 18px 22px;
+}
+.timeline h3 {
+  margin-right: auto;
+}
+#count,
+#mobileCount {
+  font-size: 13px;
+  color: var(--green);
+  margin-left: 3px;
+}
+#undo {
+  min-height: 34px;
+  width: 34px;
+  padding: 0;
+}
+.addSmall {
+  font-size: 13px;
+  min-height: 35px;
+  padding: 0 9px;
+}
+.addSmall svg {
+  width: 16px;
+  height: 16px;
+}
+#blank {
+  padding: 37px 0 31px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 9px;
+}
+.emptyArt {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f3ed;
+  color: var(--green);
+  width: 58px;
+  height: 58px;
+  margin-bottom: 5px;
+}
+.emptyArt svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 1.4;
+}
+#blank strong {
+  font-size: 16px;
+}
+#blank p,
+.muted {
+  font-size: 14px;
+  color: var(--dim);
+  line-height: 1.62;
+}
+#blank button {
+  font-size: 13px;
+  min-height: 36px;
+  color: var(--green);
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#steps {
+  padding: 0;
+  list-style: none;
+  max-height: min(410px, 43dvh);
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#steps li {
+  padding: 13px 0 5px;
+}
+#steps li + li {
+  border-top: 1px dashed var(--line);
+}
+.stop {
+  display: grid;
+  grid-template-columns: 64px 1fr 22px;
+  align-items: start;
+  padding: 8px 0;
+  gap: 14px;
+  width: 100%;
+  border: 0;
+  text-align: left;
+  background: none;
+}
+.stop .time,
+.stopInfo {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.stop .time {
+  color: var(--green);
+  padding-right: 5px;
+}
+.stop .time strong {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.stop small {
+  font-size: 12px;
+  font-weight: 520;
+  color: var(--dim);
+}
+.stopInfo {
+  border-left: 2px solid #c6dbce;
+  padding-left: 17px;
+  position: relative;
+  overflow-wrap: anywhere;
+}
+.stopInfo::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #137265;
+  position: absolute;
+  left: -6px;
+  top: 4px;
+}
+.stopInfo b {
+  font-size: 15px;
+}
+.stop svg {
+  width: 16px;
+  height: 16px;
+  color: var(--dim);
+  margin-top: 4px;
+}
+.memo,
+.gap {
+  font-size: 12px;
+  font-weight: 520;
+  color: var(--green);
+  line-height: 1.6;
+}
+.gap {
+  display: block;
+  padding: 3px 0 6px 96px;
+  color: var(--dim);
+}
+.noticeText {
+  color: #9a3c19;
+  font-size: 13px;
+}
+.totals {
+  border-top: 1px dashed #d1d6ce;
+  padding: 18px 22px 22px;
+}
+.totals > .row {
+  justify-content: space-between;
+  margin-bottom: 7px;
+  font-size: 14px;
+  color: var(--dim);
+}
+.totals .row strong {
+  font-size: 21px;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+#split {
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.totals > .row.planActions {
+  margin: 17px 0 0;
+}
+.planActions button {
+  flex: 1;
+}
+.planActions .primary {
+  flex: 1.3;
+}
+.tiny {
+  font-size: 12px;
+  text-align: center;
+  color: var(--dim);
+  margin: 13px auto;
+}
+footer {
+  justify-content: space-between;
+  font-size: 13px;
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  padding: 14px 0 20px;
+}
+footer button {
+  background: none;
+  border: 0;
+  color: var(--green);
+  font-size: 13px;
+}
+#options {
+  margin-top: 26px;
+}
+.eventDate {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.eventDate input {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+#options > p {
+  margin: 7px 0 15px;
+}
+.option {
+  padding: 20px 22px;
+  margin: 14px 0;
+}
+.option > .row {
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.option strong {
+  flex: 1;
+  font-size: 18px;
+}
+.option .stamp {
+  width: 60px;
+  height: 55px;
+}
+.option p {
+  margin: 12px 0;
+  color: #455851;
+}
+.option > small {
+  display: block;
+  color: var(--dim);
+  margin: 9px 0 15px;
+}
+.option button {
+  font-size: 14px;
+  color: var(--green);
+  background: #edf6f1;
+  border-color: transparent;
+}
+.option > .row button {
+  margin-left: auto;
+}
+.alert,
+#error {
+  color: #842608;
+  background: #ffebd7;
+  padding: 13px 18px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.alert {
+  text-align: center;
+}
+.alert button {
+  margin-left: 12px;
+  min-height: 34px;
+  border-color: #dc945e;
+}
+dialog {
+  width: min(94vw, 470px);
+  max-width: none;
+  background: white;
+  border: 0;
+  border-radius: 22px;
+  padding: 0 24px 24px;
+  color: var(--ink);
+  max-height: 90dvh;
+  box-shadow: 0 22px 56px #102e2a30;
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: #0a282975;
+}
+.bar {
+  justify-content: space-between;
+  margin-bottom: 13px;
+  padding: 21px 0 0;
+  background: white;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  padding-bottom: 8px;
+}
+#close,
+.guest button,
+.entry button:last-child {
+  width: 38px;
+  min-height: 38px;
+  flex-shrink: 0;
+  padding: 0;
+}
+dialog p {
+  margin: 10px 0;
+  line-height: 1.65;
+}
+dialog h3 {
+  margin-top: 20px;
+}
+dialog a {
+  min-height: 34px;
+}
+dialog .option {
+  padding: 13px;
+}
+.intro {
+  gap: 16px;
+}
+.intro .stamp {
+  width: 99px;
+  height: 91px;
+}
+#body {
+  overflow-wrap: anywhere;
+}
+.choices {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 17px;
+}
+.choices button {
+  min-height: 47px;
+  padding: 8px 12px;
+}
+.entry,
+.guest {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.entry button:first-child {
+  display: grid;
+  text-align: left;
+  justify-content: start;
+  flex: 1;
+  padding: 8px;
+  background: none;
+  border: 0;
+}
+.entry small {
+  font-weight: 520;
+  color: var(--dim);
+  font-size: 13px;
+}
+.guest span {
+  margin-right: auto;
+}
+form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 630;
+  margin-bottom: 13px;
+}
+form input,
+form select,
+.guest select,
+textarea,
+pre {
+  font: inherit;
+  color: var(--ink);
+  background: #f9faf6;
+  padding: 10px 12px;
+  border: 1px solid #d7ded4;
+  border-radius: 10px;
+}
+form input,
+form select,
+textarea,
+.guest select {
+  min-height: 45px;
+  font-size: 16px;
+  font-weight: 450;
+  width: 100%;
+  margin-top: 5px;
+}
+.guest select {
+  width: auto;
+  margin: 0;
+}
+.guest + form {
+  margin-top: 18px;
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.pair > * {
+  min-width: 0;
+}
+.actions {
+  margin-top: 22px;
+}
+.actions button {
+  min-height: 45px;
+}
+.actions .primary {
+  flex: 1;
+}
+.danger {
+  border-color: #edcabe;
+  color: #a13516;
+}
+textarea,
+pre {
+  display: block;
+  white-space: pre-wrap;
+  resize: vertical;
+  line-height: 1.72;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+#error {
+  border-radius: 12px;
+  margin: 12px 0 0;
+}
+#toast {
+  position: fixed;
+  z-index: 3;
+  bottom: 23px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90vw;
+  padding: 12px 20px;
+  background: #153e3a;
+  color: white;
+  font-size: 14px;
+  box-shadow: 0 6px 25px #143d3230;
+  border-radius: 15px;
+  pointer-events: none;
+}
+@media (hover: hover) {
+  button:not(:disabled):hover {
+    border-color: #52816e;
+    background: #eff7f3;
+    color: var(--green);
+  }
+  .primary:not(:disabled):hover {
+    background: #0c7165;
+    color: white;
+  }
+  .planHead button:not(:disabled):hover {
+    background: none;
+    color: #fed985;
+  }
+  .detail:not(:disabled):hover {
+    background: transparent;
+  }
+  .detail:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .card:has(.detail:hover) {
+    border-color: #8fb3a1;
+  }
+  a:hover {
+    color: var(--warm);
+  }
+}
+@media (max-width: 1160px) {
+  main {
+    grid-template-columns: minmax(0, 1fr) 366px;
+    gap: 20px;
+  }
+  .copy {
+    padding: 23px 25px 26px;
+  }
+  .banner > svg {
+    width: 93%;
+    height: auto;
+    top: auto;
+  }
+  .stamp {
+    width: 60px;
+    height: 55px;
+  }
+  .card {
+    padding: 13px 12px 9px;
+  }
+  .detail {
+    gap: 10px;
+  }
+  .detail strong {
+    font-size: 16px;
+  }
+  .heart {
+    right: 6px;
+    top: 6px;
+  }
+  .timeline,
+  .totals,
+  .planHead {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .planActions button {
+    padding: 0 8px;
+  }
+}
+@media (min-width: 821px) and (max-width: 977px) {
+  main {
+    grid-template-columns: minmax(0, 1fr) 338px;
+    gap: 16px;
+  }
+  #cards {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 14px 16px 10px;
+  }
+  .detail {
+    gap: 16px;
+  }
+  .stamp {
+    width: 72px;
+    height: 66px;
+  }
+  .banner > svg {
+    height: auto;
+    top: auto;
+    width: 90%;
+  }
+  .copy {
+    padding: 20px 22px 64px;
+  }
+  .copy p {
+    max-width: 184px;
+  }
+  .tabs {
+    gap: 16px;
+  }
+  .tabs button {
+    font-size: 15px;
+  }
+  .head > small {
+    display: none;
+  }
+}
+@media screen and (max-width: 820px) {
+  main {
+    display: block;
+    padding: 18px 0 26px;
+  }
+  body {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  .head,
+  main,
+  footer {
+    width: 92%;
+    max-width: 730px;
+  }
+  .head {
+    padding: 10px 0;
+  }
+  #home {
+    font-size: 21px;
+    gap: 7px;
+  }
+  #home img {
+    width: 34px;
+    height: 34px;
+  }
+  .head > small,
+  #invite {
+    display: none;
+  }
+  .nav {
+    gap: 7px;
+  }
+  .nav button {
+    font-size: 13px;
+    min-height: 38px;
+    padding: 0 10px;
+  }
+  .nav button svg {
+    width: 16px;
+    height: 16px;
+  }
+  body #mobile {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex !important;
+    background: white;
+    padding: 8px max(10px, 4vw) calc(8px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    z-index: 2;
+    gap: 4px;
+  }
+  #mobile button {
+    border: 0;
+    min-height: 48px;
+    font-size: 14px;
+    flex: 1;
+    padding: 0 4px;
+    color: var(--dim);
+    white-space: nowrap;
+  }
+  #mobile #toPlan {
+    flex: 1.25;
+  }
+  #mobile button[aria-pressed="true"] {
+    background: var(--mint);
+    color: var(--green);
+  }
+  #toast {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  body:not(.planning) #planner,
+  body.planning #browse {
+    display: none;
+  }
+  #planner {
+    position: static;
+  }
+  #steps {
+    max-height: none;
+  }
+  .banner > svg {
+    width: 96%;
+    top: auto;
+    height: auto;
+  }
+  h1 {
+    font-size: 31px;
+  }
+  .copy p {
+    max-width: 215px;
+  }
+}
+@media (max-width: 605px) {
+  #saved {
+    display: none;
+  }
+  .copy {
+    padding: 20px 20px 49px;
+  }
+  .copy p {
+    font-size: 13px;
+    max-width: 165px;
+  }
+  .copy span {
+    font-size: 11px;
+  }
+  .banner > svg {
+    width: 108%;
+    right: -5%;
+  }
+  h1 {
+    font-size: 27px;
+    margin: 9px 0;
+  }
+  #cards {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 39px;
+    grid-template-rows: auto auto;
+    padding: 14px;
+    gap: 4px;
+  }
+  .cardBottom {
+    display: contents;
+  }
+  .detail {
+    max-width: none;
+    align-items: start;
+    gap: 14px;
+  }
+  .detail .stamp {
+    width: 76px;
+    height: 70px;
+  }
+  .detail small {
+    margin-bottom: 4px;
+  }
+  .detail strong {
+    font-size: 17px;
+  }
+  .heart {
+    position: static;
+    width: 38px;
+    min-height: 35px;
+    align-self: start;
+  }
+  .add {
+    grid-column: 2;
+    grid-row: 2;
+    width: 38px;
+    min-height: 37px;
+    margin-top: -38px;
+    align-self: end;
+  }
+  .cardBottom > span {
+    grid-row: 2;
+    grid-column: 1;
+    align-self: end;
+    margin: -25px 0 1px 90px;
+    font-size: 12px;
+    pointer-events: none;
+  }
+  .tabs {
+    margin: 9px 0 15px;
+    gap: 0;
+    justify-content: space-between;
+  }
+  .tabs button {
+    min-height: 49px;
+    font-size: 15px;
+  }
+  .chips {
+    margin: 12px 0 15px;
+    gap: 6px;
+  }
+  .chips button {
+    padding: 0 8px;
+  }
+  .search label {
+    min-width: 0;
+    padding: 0 9px;
+  }
+  .search input {
+    font-size: 16px;
+  }
+  #hearts {
+    padding: 0 12px;
+  }
+  .planHead {
+    padding-top: 14px;
+  }
+  .timeline,
+  .totals {
+    padding: 15px 16px;
+  }
+  .option {
+    padding: 15px;
+  }
+  .option .row {
+    gap: 9px;
+  }
+  dialog {
+    padding: 0 17px 20px;
+  }
+  .bar {
+    padding-top: 15px;
+  }
+  .pair {
+    gap: 9px;
+  }
+  .pair input,
+  .pair select {
+    padding: 8px 6px;
+  }
+}
+@media (max-width: 430px) {
+  .banner > svg {
+    width: 114%;
+    right: -4%;
+  }
+  .copy {
+    padding: 17px 16px 74px;
+  }
+  .copy p {
+    max-width: 125px;
+    font-size: 13px;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  .banner,
+  .paper {
+    border-radius: 17px;
+  }
+}
+@media (max-width: 449px) {
+  #themes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.6fr;
+  }
+  #themes button {
+    white-space: nowrap;
+  }
+}
+@media (max-width: 365px) {
+  .nav button svg {
+    display: none;
+  }
+  .nav button {
+    padding: 0 8px;
+  }
+  .tabs button {
+    font-size: 14px;
+  }
+  .card {
+    padding: 12px 10px;
+  }
+  .detail {
+    gap: 9px;
+  }
+  .detail .stamp {
+    width: 62px;
+    height: 57px;
+  }
+  .detail strong {
+    font-size: 16px;
+  }
+  .cardBottom > span {
+    margin: -21px 0 1px 71px;
+    font-size: 11px;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .planHead {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .countRow {
+    gap: 4px;
+  }
+  .countRow .party {
+    padding: 0 6px;
+  }
+  .timeline,
+  .totals {
+    padding: 15px 11px;
+  }
+  .timeline .row {
+    gap: 5px;
+  }
+  .planActions button {
+    font-size: 13px;
+    gap: 3px;
+    padding: 0 4px;
+  }
+  .stop {
+    gap: 10px;
+  }
+  .date input {
+    max-width: 154px;
+  }
+  .label {
+    letter-spacing: 0;
+  }
+  .date input {
+    font-size: 14px;
+  }
+}
+@media print {
+  :root,
+  body {
+    background: white;
+  }
+  body {
+    padding: 0;
+    overflow: visible !important;
+  }
+  main {
+    width: 100%;
+    display: block;
+    padding: 0;
+  }
+  header,
+  footer,
+  #browse,
+  dialog,
+  #mobile,
+  #conflict,
+  #toast,
+  #blank,
+  #undo,
+  #append,
+  #editPlan,
+  .totals,
+  .privateCost,
+  .memo,
+  .stop svg,
+  .countRow,
+  #meeting .unset {
+    display: none !important;
+  }
+  #planner {
+    display: block !important;
+    position: static;
+  }
+  .paper {
+    box-shadow: none;
+    border: none;
+    overflow: visible;
+  }
+  .planHead,
+  .planHead::after {
+    color: #111;
+    background: white;
+  }
+  .label,
+  #meeting button {
+    color: #333;
+  }
+  .planHead {
+    border-bottom: 2px solid #123;
+    padding-bottom: 12px;
+  }
+  #steps {
+    max-height: none;
+    overflow: visible;
+  }
+  #steps li {
+    break-inside: avoid;
+  }
+  .stop {
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="head">
+  <button id="home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTUiIGZpbGw9IiMwNzU2NGUiLz48Y2lyY2xlIGN4PSIzMSIgY3k9IjE0IiByPSI2LjUiIGZpbGw9IiNmZmFmNWUiLz48cGF0aCBkPSJNOCAyN1ExOSAyNCAyMiA5TDIzIDI3Wk0yNSAxOWw5IDhoLTlaTTggMzBoMzJsLTYgN0gxNVoiIGZpbGw9IiNmZmY3ZGUiLz48L3N2Zz4K" alt="" width="40" height="40"><span>바다약속</span></button>
+  <small>부산 해변 여행 수첩</small>
+  <div class="nav">
+   <span id="saved"></span>
+   <button id="library" data-icon="book"><span>내 여행</span></button>
+   <button id="tools" data-icon="file"><span>저장·열기</span></button>
+   <button class="primary" id="invite" data-icon="share"><span>초대장</span></button>
+  </div>
+ </div>
+</header>
+<div class="alert" id="conflict" hidden role="status"></div>
+<main>
+ <div id="browse">
+  <section class="banner">
+    <svg viewBox="0 0 740 235" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <rect width="740" height="235" fill="#faebcd"/>
+      <circle cx="586" cy="110" r="70" fill="#ef7849"/>
+      <path d="M252 155Q332 133 369 105Q408 76 441 97L493 137L521 122L565 154L595 134L648 156Q679 104 740 120V205H252Z" fill="#9ecbbb"/>
+      <path d="M263 168L383 152 436 119 491 161 525 156 564 141 594 178 688 142 740 133V192H263Z" fill="#4c9988"/>
+      <g fill="none" stroke="#163e40">
+        <path d="M403 128L770 105M494 90V183M659 57v114" stroke-width="7"/>
+        <path d="M403 128Q469 114 494 90Q551 171 659 57Q696 100 773 105" stroke-width="3"/>
+        <path d="M512 108v13m16-5v6m44-3v2m15-10v8m18-18v16m18-30v29m17-41v37m35-41v43m17-28v26m17-18v16m17-11v10M456 114v15m20-27v24" stroke-width="2"/>
+      </g>
+      <path d="M102 198Q331 153 426 163T740 154V235H68Z" fill="#088581"/>
+      <path d="M190 204Q258 173 375 187T621 175T740 184V235H146Z" fill="#05695f"/>
+      <path d="M144 217Q283 183 379 210T568 203T740 200V235H146Z" fill="#104b4b"/>
+      <path d="M260 211Q340 171 442 206M518 192q45-4 85-16t111-3M588 220q48-22 112-9" fill="none" stroke="#ddeac8" stroke-width="3"/>
+      <path d="M440 153H380L434 67Z" fill="#fffdf0"/><path d="M444 87l33 62h-32Z" fill="#ffae49"/>
+      <path d="M365 157h118l-24 21h-65Z" fill="#173b41"/>
+      <g fill="none" stroke-width="3.5" stroke="#234847" stroke-linecap="round">
+        <path d="M414 35q12-3 20 5 6-11 20-12m7 31q12-2 17 4 6-9 16-8m156-19q12-2 16 4 7-11 15-10"/>
+      </g>
+      <path d="M0 0H320Q268 93 293 147T388 235H0Z" fill="#faebcd"/>
+      <g stroke="#fff4d5" stroke-width="5" fill="none" stroke-linecap="round"><path d="M502 59h60m-33 10h64m92 5h40M327 82h44"/></g>
+    </svg>
+    <div class="copy">
+      <span>BUSAN &nbsp; · &nbsp; DAY TRIP</span>
+      <h1>오늘은 어느 바다로<br>떠나 볼까요?</h1>
+      <p>해변을 골라 하루를 짜 보세요.</p>
+    </div>
+  </section>
+  <nav class="tabs" aria-label="여행 탐색">
+    <button id="places" aria-pressed="true">해변 찾기</button>
+    <button id="events" aria-pressed="false">날짜별 행사 <span id="eventCount"></span></button>
+    <button id="ideas" aria-pressed="false">추천 코스</button>
+  </nav>
+  <section id="explore" aria-label="해변 찾기">
+   <div class="search">
+    <label><i data-icon="search"></i><input id="query" type="search" placeholder="해변이나 지역 검색" aria-label="해변이나 지역 검색"></label>
+    <button id="hearts" aria-pressed="false" data-icon="heart">찜</button>
+   </div>
+   <div id="themes" class="chips"></div>
+   <div id="cards"></div>
+  </section>
+  <section id="options" hidden aria-label="추천 코스와 행사"></section>
+  <div class="notice">
+    <strong>방문 전 확인</strong>
+    <p>해변 운영과 입수 통제는 현장 안내를 따르세요. 교통편과 행사 운영도 출발 전에 다시 확인하세요.</p>
+    <div class="external" id="official"></div>
+  </div>
+ </div>
+ <aside id="planner">
+   <div class="paper">
+    <section class="planHead">
+     <div class="row label">
+       <span id="dateLabel"></span>
+       <button id="editPlan" aria-label="여행 이름, 날짜와 만날 곳 설정" data-icon="pen">수정</button>
+     </div>
+     <h2 id="name"></h2>
+     <div id="meeting"></div>
+     <div class="row countRow">
+      <label class="date"><input id="day" type="date" aria-label="여행 날짜" min="2000-01-01" max="2099-12-31"></label>
+      <button class="party" id="guests" data-icon="users"><span id="people"></span></button>
+     </div>
+    </section>
+    <div class="timeline">
+     <div class="row"><h3>나의 하루 <span id="count"></span></h3>
+       <button id="undo" aria-label="직전 변경 취소" data-icon="undo"></button>
+       <button id="append" class="addSmall" data-icon="plus">직접 추가</button>
+     </div>
+     <ol id="steps"></ol>
+     <div id="blank">
+       <div class="emptyArt" data-icon="route"></div>
+       <strong>첫 번째 목적지를 골라 주세요</strong>
+       <p>해변의 + 버튼을 누르거나<br>추천 코스로 시작할 수 있어요.</p>
+       <button id="startIdea">추천 코스 보기</button>
+     </div>
+    </div>
+    <div class="totals">
+      <div class="row"><span>예상 경비</span><strong id="sum"></strong></div>
+      <div class="row"><span id="howMany"></span><b id="split"></b></div>
+      <div class="row planActions">
+       <button id="calendar" data-icon="calendar">달력 저장</button>
+       <button id="share" class="primary" data-icon="share">초대장 만들기</button>
+      </div>
+    </div>
+   </div>
+   <p class="tiny">한국 시각 기준 · 이동 시간은 직접 확보해 주세요.</p>
+ </aside>
+</main>
+<footer><span>바다약속 &nbsp; 1.0</span><button id="about">자료 출처 · 개인정보</button></footer>
+<div id="mobile">
+ <button id="toPlaces" data-icon="search" aria-pressed="true">탐색</button>
+ <button id="toPlan" data-icon="route" aria-pressed="false">내 일정 <span id="mobileCount"></span></button>
+ <button id="toInvite" data-icon="share">초대장</button>
+</div>
+<dialog id="modal" aria-labelledby="heading">
+ <div class="row bar"><h2 id="heading"></h2><button id="close" aria-label="닫기" data-icon="close"></button></div>
+ <section id="body"></section>
+ <p role="alert" id="error" hidden></p>
+</dialog>
+<p id="toast" hidden role="status"></p>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<noscript>브라우저에서 JavaScript를 켜 주세요.</noscript>
+<script>
+"use strict";
+(() => {
+  const beaches = [
+    {
+      id: "haeundae",
+      name: "해운대 해수욕장",
+      district: "해운대구",
+      address: "해운대해변로 264",
+      transit: "2호선 해운대역 5번 출구에서 도보 약 15분",
+      parking: "해운대해수욕장 공영주차장",
+      intro:
+        "백사장에서 동백섬 쪽으로 걷거나 구남로와 해운대 전통시장을 함께 둘러보기 좋아요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=373",
+      source: "비짓부산",
+      tags: ["산책", "도심", "야경"],
+    },
+    {
+      id: "gwangalli",
+      name: "광안리 해수욕장",
+      district: "수영구",
+      address: "광안해변로 219",
+      transit: "2호선 광안역 5번 출구에서 도보 약 13분",
+      parking: "해변 인근 공영주차장",
+      intro:
+        "광안대교가 보이는 해변이에요. 해안가 카페에 들렀다가 저녁 풍경을 즐겨 보세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=377",
+      source: "비짓부산",
+      tags: ["도심", "야경", "해양 스포츠"],
+    },
+    {
+      id: "songjeong",
+      name: "송정 해수욕장",
+      district: "해운대구",
+      address: "송정해변로 62",
+      transit: "송정해수욕장입구 정류장에서 도보 약 10분",
+      parking: "송정해수욕장 노상공영주차장",
+      intro:
+        "서핑으로 알려진 동부산 해변이에요. 모래사장과 바다를 거닐며 보드를 타는 풍경을 감상해 보세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=1356",
+      source: "비짓부산",
+      tags: ["해양 스포츠", "산책"],
+    },
+    {
+      id: "songdo",
+      name: "송도 해수욕장",
+      district: "서구",
+      address: "송도해변로 100",
+      transit: "송도해수욕장 정류장에서 도보 약 3분",
+      parking: "송도해수욕장 공영주차장",
+      intro:
+        "해변 위를 지나는 케이블카와 바다 쪽으로 뻗은 산책로가 한눈에 들어오는 서구의 해변이에요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=286",
+      source: "비짓부산",
+      tags: ["산책", "도심"],
+    },
+    {
+      id: "dadaepo-west",
+      name: "다대포 서측 해수욕장",
+      district: "사하구",
+      address: "몰운대1길 14 일대 · 몰운대 방향 오른쪽",
+      transit: "1호선 다대포해수욕장역 2번 출구에서 도보 약 8분",
+      parking: "다대포해수욕장 공영주차장",
+      intro:
+        "낙동강 하구의 너른 모래밭과 해 질 무렵 물빛이 인상적이에요. 동측과 만나는 장소를 구분해 주세요.",
+      url: "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=366",
+      source: "비짓부산",
+      tags: ["산책", "노을", "자연"],
+    },
+    {
+      id: "dadaepo-east",
+      name: "다대포 동측 해수욕장",
+      district: "사하구",
+      address: "몰운대 방향 왼쪽 · 횟집 골목 뒤 동측해변",
+      transit: "1호선 다대포해수욕장역에서 몰운대 쪽으로 이동",
+      parking: null,
+      intro:
+        "바다를 향한 계단과 벤치가 있는 산책로를 따라 걸어 보세요. 약속할 땐 동측이라고 알려 주세요.",
+      url: "https://www.busan.go.kr/news/storyreport/view?dataNo=71601&gugun=Next",
+      source: "부산시보",
+      tags: ["산책", "자연"],
+    },
+    {
+      id: "ilgwang",
+      name: "일광 해수욕장",
+      district: "기장군",
+      address: "일광읍 삼성리 116-9",
+      transit: "기장군 갈맷길 1코스 안내 참고 · 일광해수욕장 재난전광판 부근",
+      parking: null,
+      intro:
+        "기장군 일광읍에 자리한 해변이에요. 금빛 모래와 완만히 휜 해안선을 따라 산책을 계획해 보세요.",
+      url: "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000309002000000",
+      source: "기장군 문화관광",
+      tags: ["산책", "자연"],
+    },
+    {
+      id: "imrang",
+      name: "임랑 해수욕장",
+      district: "기장군",
+      address: "장안읍 임랑해안길 51",
+      transit: "기장군 갈맷길 1코스 출발 지점 · 임랑해수욕장 입구",
+      parking: null,
+      intro:
+        "부산과 울산 경계 가까이, 해송과 모래사장이 나란히 이어지는 곳이에요. 임랑해맞이마을도 가까워요.",
+      url: "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000309002002000",
+      source: "기장군 문화관광",
+      tags: ["산책", "자연"],
+    },
+  ];
+  const lights =
+    "https://www.busan.go.kr/news/snsbusan05/view?curPage=1&dataNo=73640";
+  const events = [
+    {
+      id: "haeundae-light-26",
+      beach: "haeundae",
+      name: "제13회 해운대 빛축제",
+      place: "해운대해수욕장과 구남로",
+      from: "2026-11-28",
+      until: "2027-01-10",
+      info: "야간 조명 관람 · 점등 시간은 공지 확인",
+      url: lights,
+    },
+    {
+      id: "millac-26",
+      beach: "gwangalli",
+      name: "제3회 밀락 루체 페스타",
+      place: "광안리 인근 민락수변공원",
+      from: "2026-11-14",
+      until: "2027-01-10",
+      info: "민락수변공원 일대의 빛 전시 · 운영 시간 확인",
+      url: lights,
+    },
+    {
+      id: "gwangalli-drone-26",
+      beach: "gwangalli",
+      name: "광안리 드론 공연",
+      place: "광안리 해변",
+      from: "2026-12-01",
+      until: "2026-12-31",
+      weekday: 6,
+      times: [1140, 1260],
+      info: "토요일 19시·21시 예정 · 날씨와 통신 상황에 따라 변경 가능",
+      url: "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6521&menuCd=DOM_000000204012000000",
+    },
+    {
+      id: "countdown-27",
+      beach: "gwangalli",
+      name: "2027 카운트다운 부산",
+      place: "광안리 해변",
+      from: "2026-12-31",
+      until: "2026-12-31",
+      times: [1320],
+      length: 130,
+      info: "12월 31일 22시부터 다음 날 0시 10분까지 예정",
+      url: "https://www.busan.go.kr/eng/bsevents/1766345",
+    },
+  ];
+  const activities = {
+    haeundae: [
+      "구남로에서 만나기",
+      "해변 산책",
+      "전통시장 둘러보기",
+      "동백섬 쪽으로 걷기",
+    ],
+    gwangalli: [
+      "광안대교 사진 남기기",
+      "바다 앞 카페",
+      "해양 스포츠 운영 문의",
+      "저녁 바다 산책",
+    ],
+    songjeong: ["해변 따라 걷기", "서핑 강습 일정 문의", "서핑 풍경 감상"],
+    songdo: [
+      "바다 산책로 걷기",
+      "해상 케이블카 운영 확인",
+      "해변에서 사진 찍기",
+    ],
+    "dadaepo-west": ["모래밭 산책", "낙동강 하구 바라보기", "노을 사진 남기기"],
+    "dadaepo-east": ["동측 조형물 찾기", "해안 산책로 걷기", "벤치에서 쉬기"],
+    ilgwang: ["해변 산책", "갈맷길 구간 확인", "바다 앞 휴식"],
+    imrang: ["해맞이마을 들르기", "해송과 모래밭 산책", "갈맷길 시작점 찾기"],
+  };
+  const ideas = [
+    {
+      title: "광안리 저녁 산책",
+      label: "저녁 바다",
+      id: "gwangalli",
+      steps: [
+        [1010, 50, "바다 앞 카페"],
+        [1080, 50, "해변 따라 걷기"],
+        [1160, 25, "광안대교 야경 사진"],
+      ],
+    },
+    {
+      title: "다대포 두 해변 산책",
+      label: "한적한 오후",
+      id: "dadaepo-east",
+      steps: [
+        [820, 60, "동측 해안 산책로"],
+        [920, 45, "휴식과 간식"],
+        [1005, 60, "서측 모래밭 걷기", "dadaepo-west"],
+      ],
+    },
+    {
+      title: "해운대와 송정의 하루",
+      label: "동부산 하루",
+      id: "haeundae",
+      steps: [
+        [625, 70, "구남로와 해변 걷기"],
+        [720, 70, "전통시장 점심"],
+        [875, 90, "송정 바다 구경", "songjeong"],
+      ],
+    },
+  ];
+  const links = {
+    festival: "https://www.busan.go.kr/eng/bsevents",
+    city: "https://www.data.go.kr/data/15043252/fileData.do",
+    trails:
+      "https://www.gijang.go.kr/tour/index.gijang?menuCd=DOM_000000301002002002",
+    safety:
+      "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?category=summerWaterPlay&menuSn=4",
+    sea: "https://www.weather.go.kr/w/forecast/ocean.do",
+    warning: "https://www.weather.go.kr/w/weather/warning/status.do",
+    rip: "https://www.weather.go.kr/w/forecast/ocean/ripcurrent.do",
+    drone: "https://www.gwangallimdrone.co.kr/",
+  };
+  globalThis.Bada = { beaches, events, activities, ideas, links };
+})();
+
+</script>
+<script>
+"use strict";
+(() => {
+  const { beaches, events } = Bada;
+  const LIMIT = 18,
+    TRIPS = 24;
+  const today = (epoch = Date.now()) =>
+    new Date(epoch + 9 * 3600_000).toISOString().slice(0, 10);
+  const id = () =>
+    Array.from(crypto.getRandomValues(new Uint8Array(10)), (b) =>
+      b.toString(16).padStart(2, "0"),
+    ).join("");
+  const place = (key) => beaches.find((b) => b.id === key);
+  const eventFor = (key) => events.find((e) => e.id === key);
+  const sorted = (steps) => [...steps].sort((a, b) => a.start - b.start);
+  const pad = (n) => String(n).padStart(2, "0");
+  const clock = (n) => pad(Math.floor(n / 60) % 24) + ":" + pad(n % 60);
+  const endText = (step) =>
+    (step.start + step.length >= 1440 ? "다음 날 " : "") +
+    clock(step.start + step.length);
+  function check(
+    valid,
+    message = "올바른 바다약속 파일이나 링크를 선택해 주세요.",
+  ) {
+    if (!valid) throw Error(message);
+  }
+  function number(n, lo, hi, message) {
+    check(Number.isSafeInteger(n) && n >= lo && n <= hi, message);
+    return n;
+  }
+  function field(s, min, max, label) {
+    const message =
+      label +
+      " 항목은 " +
+      (min ? min + "~" : "") +
+      max +
+      "자 이내로 입력하세요.";
+    check(
+      typeof s === "string" &&
+        !/[\u0000-\u001f\u007f-\u009f\ud800-\udfff\u2028-\u2029\u202a-\u202e\u2066-\u2069]/u.test(
+          s,
+        ),
+      message,
+    );
+    s = s.trim();
+    check(s.length >= min && s.length <= max, message);
+    return s;
+  }
+  function key(k) {
+    check(typeof k === "string" && /^[a-f0-9]{20}$/.test(k));
+    return k;
+  }
+  function dateOnly(s) {
+    const message = "여행 날짜를 확인하세요. 2000~2099년까지 지원합니다.";
+    check(typeof s === "string" && /^20\d\d-\d\d-\d\d$/.test(s), message);
+    const dt = new Date(s + "T00:00:00Z");
+    check(
+      Number.isFinite(dt.getTime()) && dt.toISOString().slice(0, 10) === s,
+      message,
+    );
+    return s;
+  }
+  function minutes(text) {
+    check(/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(text), "시작 시각을 선택하세요.");
+    return +text.slice(0, 2) * 60 + +text.slice(3);
+  }
+  function dayText(day) {
+    const d = new Date(dateOnly(day) + "T00:00Z");
+    return (
+      d.getUTCMonth() +
+      1 +
+      "월 " +
+      d.getUTCDate() +
+      "일 (" +
+      "일월화수목금토"[d.getUTCDay()] +
+      ")"
+    );
+  }
+  function applies(event, date) {
+    return (
+      !!event &&
+      date >= event.from &&
+      date <= event.until &&
+      (event.weekday === undefined ||
+        event.weekday === new Date(date + "T00:00Z").getUTCDay())
+    );
+  }
+  function validateStep(raw) {
+    check(raw && place(raw.beach));
+    const step = {
+      id: key(raw.id),
+      beach: raw.beach,
+      start: number(raw.start, 0, 1439, "시작 시각은 여행 당일로 정해 주세요."),
+      length: number(
+        raw.length,
+        5,
+        480,
+        "머무는 시간은 5~480분으로 정해 주세요.",
+      ),
+      label: field(raw.label, 1, 45, "일정 이름"),
+      cost: number(
+        raw.cost,
+        0,
+        99999999,
+        "비용은 0~99,999,999원 사이의 정수로 입력하세요.",
+      ),
+      memo: field(raw.memo, 0, 140, "개인 메모"),
+      event: field(raw.event, 0, 60, "행사"),
+    };
+    if (step.event)
+      check(
+        eventFor(step.event)?.beach === step.beach,
+        "행사 위치가 맞지 않아요.",
+      );
+    return step;
+  }
+  function validate(raw) {
+    check(raw && Array.isArray(raw.steps) && Array.isArray(raw.guests));
+    check(
+      raw.steps.length <= LIMIT,
+      "하루에 일정은 " + LIMIT + "개까지 담을 수 있어요.",
+    );
+    check(raw.guests.length <= 30, "동행자는 30명까지 기록할 수 있어요.");
+    const steps = sorted(raw.steps.map(validateStep));
+    const guests = raw.guests.map((g) => {
+      check(g && ["yes", "maybe", "no"].includes(g.answer));
+      return {
+        id: key(g.id),
+        name: field(g.name, 1, 18, "별명"),
+        answer: g.answer,
+      };
+    });
+    check(
+      new Set([...steps, ...guests].map((row) => row.id)).size ===
+        steps.length + guests.length,
+    );
+    check(
+      new Set(guests.map((g) => g.name.toLocaleLowerCase())).size ===
+        guests.length,
+      "이미 있는 별명이에요.",
+    );
+    for (let i = 1; i < steps.length; i++) {
+      const prev = steps[i - 1];
+      check(
+        prev.start + prev.length <= steps[i].start,
+        clock(prev.start) +
+          " " +
+          prev.label +
+          " 일정과 시간이 겹쳐요. " +
+          endText(prev) +
+          "에 끝납니다.",
+      );
+    }
+    return {
+      id: key(raw.id),
+      title: field(raw.title, 1, 42, "여행 이름"),
+      day: dateOnly(raw.day),
+      meeting: field(raw.meeting, 0, 95, "만날 장소"),
+      guests,
+      steps,
+    };
+  }
+  function newTrip(day = today()) {
+    return {
+      id: id(),
+      title: "부산 바다 여행",
+      day,
+      meeting: "",
+      guests: [],
+      steps: [],
+    };
+  }
+  function fromIdea(idea, day) {
+    const trip = newTrip(day);
+    trip.title = idea.title;
+    trip.steps = idea.steps.map(([start, length, label, beach = idea.id]) => ({
+      id: id(),
+      start,
+      length,
+      label,
+      beach,
+      cost: 0,
+      memo: "",
+      event: "",
+    }));
+    return validate(trip);
+  }
+  function validBook(raw) {
+    check(
+      raw?.version === 1 &&
+        Array.isArray(raw.plans) &&
+        raw.plans.length &&
+        Array.isArray(raw.favorites),
+    );
+    check(
+      raw.plans.length <= TRIPS,
+      "저장할 수 있는 여행은 최대 " +
+        TRIPS +
+        "개예요. 기존 여행을 백업하고 사용하지 않는 항목을 삭제하세요.",
+    );
+    const plans = raw.plans.map(validate);
+    check(
+      new Set(plans.map((p) => p.id)).size === plans.length &&
+        plans.some((p) => p.id === raw.current),
+    );
+    return {
+      version: 1,
+      plans,
+      current: raw.current,
+      favorites: [...new Set(raw.favorites.filter((k) => place(k)))],
+    };
+  }
+  function newBook(legacy = []) {
+    const trip = newTrip();
+    return validBook({
+      version: 1,
+      current: trip.id,
+      plans: [trip],
+      favorites: Array.isArray(legacy) ? legacy : [],
+    });
+  }
+  function calculate(trip) {
+    const people = trip.guests.filter((g) => g.answer === "yes").length + 1;
+    const total = trip.steps.reduce((n, s) => n + s.cost, 0);
+    const time = trip.steps.reduce((n, s) => n + s.length, 0);
+    return {
+      people,
+      total,
+      share: Math.floor(total / people),
+      extra: total % people,
+      time,
+    };
+  }
+  function nextSlot(steps, length = 60) {
+    const last = steps.at(-1);
+    if (!last) return 11 * 60;
+    const next = last.start + last.length + 30;
+    if (next < 1440) return next;
+    let t = 8 * 60;
+    for (const step of steps) {
+      if (step.start - t >= length) return t;
+      t = Math.max(t, step.start + step.length);
+    }
+    return t < 1440 ? t : 0;
+  }
+  function invite(trip) {
+    const { day, title, meeting, steps } = validate(trip);
+    return {
+      format: "bada-invite-v1",
+      day,
+      title,
+      meeting,
+      steps: steps.map(({ beach, start, length, label, event }) => ({
+        beach,
+        start,
+        length,
+        label,
+        event,
+      })),
+    };
+  }
+  function backup(trip) {
+    return { format: "bada-plan-v1", trip: validate(trip) };
+  }
+  function restore(raw) {
+    if (raw?.format === "bada-plan-v1")
+      return { ...validate(raw.trip), id: id() };
+    check(
+      raw?.format === "bada-invite-v1" &&
+        Array.isArray(raw.steps) &&
+        raw.steps.length <= LIMIT,
+    );
+    return validate({
+      id: id(),
+      title: raw.title,
+      meeting: raw.meeting,
+      day: raw.day,
+      guests: [],
+      steps: raw.steps.map((step) => ({
+        id: id(),
+        beach: step?.beach,
+        start: step?.start,
+        length: step?.length,
+        label: step?.label,
+        event: step?.event,
+        cost: 0,
+        memo: "",
+      })),
+    });
+  }
+  function fragment(trip) {
+    const text = JSON.stringify(invite(trip));
+    const bytes = new TextEncoder().encode(text);
+    return btoa(String.fromCharCode(...bytes))
+      .replaceAll("+", "-")
+      .replaceAll("/", "_")
+      .replace(/=+$/, "");
+  }
+  function parseLink(value) {
+    check(
+      typeof value === "string" &&
+        value.length < 12000 &&
+        /^[a-zA-Z0-9_-]+$/.test(value),
+    );
+    let data;
+    try {
+      const binary = atob(value.replaceAll("-", "+").replaceAll("_", "/"));
+      data = JSON.parse(
+        new TextDecoder("utf8", { fatal: true }).decode(
+          Uint8Array.from(binary, (ch) => ch.charCodeAt(0)),
+        ),
+      );
+    } catch {
+      check(false);
+    }
+    check(data?.format === "bada-invite-v1");
+    return restore(data);
+  }
+  function venue(s) {
+    const event = eventFor(s.event);
+    const site = place(s.beach);
+    return event?.place ?? site.name;
+  }
+  function message(trip) {
+    const { title, day, meeting, steps } = invite(trip);
+    return [
+      title,
+      day + " · " + dayText(day) + " · 한국 시각",
+      meeting && "만날 곳 · " + meeting,
+      ...steps.map(
+        (s) =>
+          clock(s.start) + "–" + endText(s) + " " + venue(s) + " · " + s.label,
+      ),
+      "운영과 행사는 방문 전에 다시 확인해 주세요.",
+    ]
+      .filter(Boolean)
+      .join("\n");
+  }
+  function icsEscape(value) {
+    return value
+      .replaceAll("\\", "\\\\")
+      .replaceAll(",", "\\,")
+      .replaceAll(";", "\\;")
+      .replace(/\r?\n/g, "\\n");
+  }
+  function fold(line) {
+    const enc = new TextEncoder();
+    let current = "",
+      bytes = 0;
+    for (const ch of line) {
+      const size = enc.encode(ch).length;
+      if (bytes + size > 75) {
+        current += "\r\n ";
+        bytes = 1;
+      }
+      current += ch;
+      bytes += size;
+    }
+    return current;
+  }
+  const utc = (date) =>
+    date.toISOString().slice(0, 19).replace(/[-:]/g, "") + "Z";
+  function calendar(trip, stamp = new Date()) {
+    const p = validate(trip);
+    check(p.steps.length, "달력에 넣을 일정을 먼저 추가하세요.");
+    const base = Date.parse(p.day + "T00:00:00+09:00");
+    const lines = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//Bada Busan//Day Trip 1.0//KO",
+      "CALSCALE:GREGORIAN",
+    ];
+    for (const s of p.steps) {
+      const site = place(s.beach);
+      lines.push(
+        "BEGIN:VEVENT",
+        "UID:" + p.id + "." + s.id + "@bada.invalid",
+        "DTSTAMP:" + utc(stamp),
+        "DTSTART:" + utc(new Date(base + s.start * 60000)),
+        "DTEND:" + utc(new Date(base + (s.start + s.length) * 60000)),
+        "SUMMARY:" + icsEscape(s.label + " · " + site.name),
+        "LOCATION:" +
+          icsEscape(
+            "부산 " +
+              site.district +
+              " " +
+              (eventFor(s.event)?.place ?? site.address),
+          ),
+        "DESCRIPTION:" +
+          icsEscape(
+            [
+              p.title,
+              p.meeting && "만날 곳 · " + p.meeting,
+              "예정한 일정입니다. 운영 여부를 확인하세요.",
+            ]
+              .filter(Boolean)
+              .join("\n"),
+          ),
+        "END:VEVENT",
+      );
+    }
+    lines.push("END:VCALENDAR");
+    return lines.map(fold).join("\r\n") + "\r\n";
+  }
+  Object.assign(Bada, {
+    id,
+    place,
+    eventFor,
+    clock,
+    endText,
+    minutes,
+    dateOnly,
+    dayText,
+    today,
+    applies,
+    validate,
+    newTrip,
+    newBook,
+    fromIdea,
+    validBook,
+    calculate,
+    nextSlot,
+    invite,
+    backup,
+    restore,
+    fragment,
+    parseLink,
+    message,
+    calendar,
+    LIMIT,
+    TRIPS,
+  });
+})();
+
+</script>
+<script>
+"use strict";
+(() => {
+  const paths = {
+    file: "M5 3h10l5 5v13H5ZM14 3v6h6M9 13h7m-7 4h5",
+    book: "M4 5h3m-3 5h3m-3 5h3M6 3h14v18H6ZM11 7h5",
+    search: "M10 17a7 7 0 1 0-.01 0M15 15l6 6",
+    share:
+      "M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l8-5M8 13l8 5",
+    pen: "m4 16 12-12 4 4-12 12-5 1ZM13 7l4 4",
+    heart: "M12 21C9 18 2 14 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 6-7 10-10 13Z",
+    users:
+      "M12 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M1 20a7 7 0 0 1 14 0M15 5a4 4 0 0 1 0 7m2 2q5 0 5 6",
+    plus: "M5 12h14M12 5v14",
+    close: "M6 6l12 12M6 18 18 6",
+    trash: "M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7",
+    calendar:
+      "M3 5h18v16H3ZM3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1m-9 3h1m3 0h1",
+    route:
+      "M8 18H6q-4 0-4-4t4-4h12q4 0 4 4t-4 4h-2M4 4l4 4 4-4M12 21a3 3 0 1 0-.01 0",
+    undo: "M3 10h10q8 0 8 9M9 4l-6 6 6 6",
+    pin: "M12 22s-8-8-8-13a8 8 0 1 1 16 0c0 5-8 13-8 13ZM12 12a3 3 0 1 1 .01 0",
+    arrow: "M4 12h16m-6-6 6 6-6 6",
+    out: "M6 18 18 6H8m10 0v10",
+    copy: "M3 15V3h12M9 9h12v12H9Z",
+    down: "M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5",
+    printer: "M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6Z",
+  };
+  function icon(name) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    const shape = document.createElementNS(svg.namespaceURI, "path");
+    shape.setAttribute("d", paths[name]);
+    svg.append(shape);
+    return svg;
+  }
+  // Static illustrated stamps for each destination. Only internal constants form the SVG.
+  const stamps = {
+    haeundae: [
+      "#b5dcde",
+      "#fbe9cb",
+      '<path d="M6 54V30h10v24m3 0V18h9v36m3 0V11h9v43m3 0V26h7v28m9-2 12-20v20Z" fill="#266578"/><path d="M33 15v32M22 23V45M9 34v14" stroke="#d2eee0" stroke-width="3"/>',
+    ],
+    gwangalli: [
+      "#f7b797",
+      "#ffe5b9",
+      '<path d="M2 47h85M20 22v34m48-40v40" stroke="#44416b" stroke-width="4"/><path d="M0 40q12 0 20-18Q44 68 68 16q10 21 24 18" fill="none" stroke="#44416b" stroke-width="2"/><path d="M28 35v12m9-6v6m12-5v5m10-14v14" stroke="#44416b"/>',
+    ],
+    songjeong: [
+      "#99d9d2",
+      "#ffedbe",
+      '<path d="M0 60q24-44 55-20 12 9 5 15Q37 46 34 67" fill="#0f818a"/><ellipse cx="52" cy="42" rx="7" ry="31" fill="#f26039" transform="rotate(29 52 42)"/><path d="M42 60l21-38" stroke="#ffe8b0" stroke-width="2"/>',
+    ],
+    songdo: [
+      "#a7cfdf",
+      "#fff0bd",
+      '<path d="M-3 34 100 5M36 24v12" fill="none" stroke="#173c4c" stroke-width="2"/><rect x="17" y="32" width="37" height="23" rx="5" fill="#db5032"/><path d="M21 38h29" stroke="#fff5d3" stroke-width="7"/>',
+    ],
+    "dadaepo-west": [
+      "#e9a7a6",
+      "#ffb351",
+      '<circle cx="44" cy="45" r="24" fill="#fff5bb"/><path d="M0 56Q18 35 33 47L50 55 67 43 90 48V62H0Z" fill="#aa5a68"/>',
+    ],
+    "dadaepo-east": [
+      "#fed19b",
+      "#fff6d6",
+      '<path d="M0 51 34 32 56 43 89 32v36H0" fill="#428674"/><path d="M23 35h32v8H23ZM20 47h40v4H20Z" fill="#8d4427"/><path d="M26 36v24m26-24v24" stroke="#71362a" stroke-width="3"/>',
+    ],
+    ilgwang: [
+      "#f4dca1",
+      "#ee7040",
+      '<path d="M0 42 25 12 47 39 60 29 89 51v9H0" fill="#609d76"/><path d="M30 53h34L55 60H34Z" fill="#a33727"/><path d="M43 50 57 29v21Z" fill="#fffbe6"/>',
+    ],
+    imrang: [
+      "#bed6ba",
+      "#ffe2a4",
+      '<path d="M18 60V28m16 29V18M49 60V33" stroke="#634536" stroke-width="5"/><path d="M2 42 17 15l15 27H2M16 37 34 6l17 31Zm20 5 13-21 12 21Z" fill="#07564e"/>',
+    ],
+  };
+  function stamp(site) {
+    const [sky, sun, shape] = stamps[site.id];
+    const el = document.createElement("span");
+    el.className = "stamp";
+    el.setAttribute("aria-hidden", "true");
+    el.innerHTML =
+      '<svg viewBox="0 0 88 82" preserveAspectRatio="xMidYMid slice"><rect width="88" height="82" fill="' +
+      sky +
+      '"/><circle cx="66" cy="19" r="11" fill="' +
+      sun +
+      '"/>' +
+      shape +
+      '<path d="M0 55q12-5 21-2t30 1 37-2V82H0Z" fill="#076f73"/><path d="M0 65q23-5 50 0t49-1v20H0Z" fill="#0a514e"/><path d="M8 63h15m12-3h34M20 73h22m22-3h12" stroke="#f9f2ca" stroke-width="2" fill="none"/></svg>';
+    return el;
+  }
+  Object.assign(Bada, { icon, stamp });
+})();
+
+</script>
+<script>
+"use strict";
+(() => {
+  const B = Bada;
+  const { icon, stamp } = B;
+  const $ = (id) => document.getElementById(id);
+  const make = (tag, text, cls) => {
+    const el = document.createElement(tag);
+    if (text !== undefined) el.textContent = text;
+    if (cls) el.className = cls;
+    return el;
+  };
+  function button(text, action, symbol = "", cls = "") {
+    const el = make("button", text, cls);
+    el.type = "button";
+    el.onclick = action;
+    if (symbol) el.prepend(icon(symbol));
+    return el;
+  }
+  function link(text, url) {
+    const a = make("a", text);
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.append(icon("out"));
+    return a;
+  }
+  function label(el, name) {
+    el.setAttribute("aria-label", name);
+    el.title = name;
+  }
+  function press(el, value) {
+    el.setAttribute("aria-pressed", String(value));
+  }
+  document
+    .querySelectorAll("[data-icon]")
+    .forEach((el) => el.prepend(icon(el.dataset.icon)));
+  const money = (value) => value.toLocaleString("ko-KR") + "원";
+  const storage = "bada:book:v1";
+  let book,
+    last = null,
+    disabled = false,
+    paused = false,
+    previous = null,
+    tab = "places",
+    theme = "",
+    starred = false,
+    timer;
+  const plan = () => book.plans.find((p) => p.id === book.current);
+  function toast(text) {
+    clearTimeout(timer);
+    $("toast").textContent = text;
+    $("toast").hidden = false;
+    timer = setTimeout(() => ($("toast").hidden = true), 4500);
+  }
+  const warn = (message) => {
+    if (!$("modal").open) {
+      toast(message);
+      return;
+    }
+    $("error").textContent = message;
+    $("error").hidden = false;
+    $("error").scrollIntoView({ block: "nearest" });
+  };
+  function modal(title) {
+    $("heading").textContent = title;
+    $("body").replaceChildren();
+    $("error").hidden = true;
+    $("toast").hidden = true;
+    if (!$("modal").open) $("modal").showModal();
+    $("modal").scrollTop = 0;
+    $("close").focus();
+    return $("body");
+  }
+  const close = () => $("modal").close();
+  $("close").onclick = close;
+  function protection() {
+    $("saved").textContent =
+      paused || disabled ? "저장 일시 중지" : "이 기기에 저장";
+    const alert = $("conflict");
+    alert.hidden = !paused && !disabled;
+    if (!alert.hidden) {
+      alert.textContent = paused
+        ? "다른 탭에서 여행 수첩이 바뀌어 자동 저장을 멈췄어요. 현재 여행을 백업하고 새로고침하세요."
+        : "이 브라우저에 저장할 수 없어요. 창을 닫기 전에 여행을 백업하세요.";
+      alert.append(button("백업", () => savePrivate()));
+    }
+  }
+  try {
+    last = localStorage.getItem(storage);
+    if (last) book = B.validBook(JSON.parse(last));
+    else {
+      let old = [];
+      try {
+        old = JSON.parse(localStorage.getItem("favorite-beaches") || "[]");
+      } catch {}
+      book = B.newBook(old);
+    }
+  } catch {
+    disabled = true;
+    book = B.newBook();
+  }
+  function persist() {
+    if (!paused && !disabled) {
+      try {
+        if (localStorage.getItem(storage) !== last) paused = true;
+        else {
+          const value = JSON.stringify(book);
+          localStorage.setItem(storage, value);
+          last = value;
+        }
+      } catch {
+        disabled = true;
+      }
+    }
+    protection();
+  }
+  window.addEventListener("storage", (e) => {
+    if ((e.key === storage || !e.key) && e.newValue !== last) {
+      paused = true;
+      protection();
+    }
+  });
+  window.addEventListener("beforeunload", (e) => {
+    if (paused || disabled) {
+      e.preventDefault();
+      e.returnValue = "";
+    }
+  });
+  function mutate(fn, remember = true) {
+    try {
+      const next = structuredClone(book);
+      fn(
+        next.plans.find((p) => p.id === next.current),
+        next,
+      );
+      const changed = B.validBook(next);
+      if (remember && JSON.stringify(changed) !== JSON.stringify(book))
+        previous = book;
+      if (!remember) previous = null;
+      book = changed;
+      persist();
+      paint();
+      return true;
+    } catch (error) {
+      warn(error.message);
+      return false;
+    }
+  }
+  function newPlan(trip) {
+    const added = mutate((_, all) => {
+      all.plans.unshift(trip);
+      all.current = trip.id;
+    });
+    if (added) {
+      close();
+      show(true);
+      toast("새 여행 수첩을 열었어요.");
+    }
+  }
+  function show(planning) {
+    document.body.classList.toggle("planning", planning);
+    press($("toPlan"), planning);
+    press($("toPlaces"), !planning);
+    window.scrollTo(0, 0);
+  }
+  function showTab(id) {
+    tab = id;
+    for (const name of ["places", "events", "ideas"])
+      press($(name), name === id);
+    $("explore").hidden = tab !== "places";
+    $("options").hidden = tab === "places";
+    paintOptions();
+  }
+  $("home").onclick = () => {
+    show(false);
+    showTab("places");
+  };
+  $("places").onclick =
+    $("events").onclick =
+    $("ideas").onclick =
+      (e) => showTab(e.currentTarget.id);
+  $("startIdea").onclick = () => {
+    show(false);
+    showTab("ideas");
+    $("ideas").scrollIntoView({ block: "start" });
+  };
+  $("toPlaces").onclick = () => show(false);
+  $("toPlan").onclick = () => show(true);
+  $("query").oninput = paintCards;
+  $("hearts").onclick = () => {
+    starred = !starred;
+    press($("hearts"), starred);
+    paintCards();
+  };
+  function favorite(site) {
+    const next = book.favorites.includes(site.id)
+      ? book.favorites.filter((id) => id !== site.id)
+      : [...book.favorites, site.id];
+    book = { ...book, favorites: next };
+    if (previous) previous = { ...previous, favorites: [...next] };
+    persist();
+    paintCards();
+  }
+  const themes = ["", "산책", "야경", "해양 스포츠", "노을", "자연", "도심"];
+  const chips = themes.map((value) => {
+    const chip = button(value || "전체", () => {
+      theme = value;
+      paintCards();
+    });
+    $("themes").append(chip);
+    return chip;
+  });
+  function paintCards() {
+    chips.forEach((chip, i) => press(chip, theme === themes[i]));
+    const q = $("query").value.toLowerCase().replaceAll(/\s/g, "");
+    const cards = $("cards");
+    cards.replaceChildren();
+    for (const place of B.beaches) {
+      const saved = book.favorites.includes(place.id);
+      if (starred && !saved) continue;
+      if (theme && !place.tags.includes(theme)) continue;
+      if (
+        ![place.name, place.district, place.address, ...place.tags, place.id]
+          .join("")
+          .toLowerCase()
+          .replaceAll(/\s/g, "")
+          .includes(q)
+      )
+        continue;
+      const card = make("article", undefined, "card");
+      const detail = button("", () => beachDialog(place), "", "detail");
+      const words = make("span");
+      words.append(make("small", place.district), make("strong", place.name));
+      detail.append(stamp(place), words);
+      const heart = button("", () => favorite(place), "heart", "heart");
+      press(heart, saved);
+      label(heart, place.name + " 찜");
+      const add = button(
+        "",
+        () => stepDialog({ beach: place.id }),
+        "plus",
+        "add",
+      );
+      label(add, place.name + " 일정 추가");
+      const row = make("div", undefined, "row cardBottom");
+      row.append(make("span", place.tags.join(" · ")), add);
+      card.append(detail, heart, row);
+      cards.append(card);
+    }
+    if (!cards.children.length) {
+      const empty = make("div", undefined, "empty");
+      empty.append(
+        make(
+          "strong",
+          starred
+            ? "조건에 맞는 찜한 해변이 없어요."
+            : "맞는 해변을 찾을 수 없어요.",
+        ),
+        button("전체 보기", () => {
+          theme = "";
+          starred = false;
+          press($("hearts"), false);
+          $("query").value = "";
+          paintCards();
+        }),
+      );
+      cards.append(empty);
+    }
+  }
+  function beachDialog(site) {
+    const body = modal(site.name);
+    const intro = make("div", undefined, "intro");
+    intro.append(stamp(site), make("p", site.intro));
+    body.append(
+      intro,
+      make("h3", "위치와 교통"),
+      make("p", "부산 " + site.district + " " + site.address),
+      make("p", site.transit),
+      link(site.source + " 안내", site.url),
+    );
+    if (site.district === "기장군") body.append(link("갈맷길", B.links.trails));
+    body.append(make("h3", "여기서 할 일"));
+    const choices = make("div", undefined, "choices");
+    for (const action of B.activities[site.id])
+      choices.append(
+        button(
+          action,
+          () => stepDialog({ beach: site.id, label: action }),
+          "plus",
+        ),
+      );
+    body.append(choices);
+    const events = B.events.filter(
+      (e) => e.beach === site.id && B.applies(e, plan().day),
+    );
+    if (events.length) {
+      body.append(make("h3", B.dayText(plan().day) + " 행사"));
+      for (const event of events) body.append(eventCard(event));
+    }
+    const links = make("div", undefined, "external");
+    links.append(
+      link("해상 예보", B.links.sea),
+      link("물놀이 안내", B.links.safety),
+    );
+    if (site.id === "haeundae") links.append(link("이안류 예측", B.links.rip));
+    body.append(
+      make(
+        "p",
+        "해양 스포츠 운영 여부와 예약 조건, 현장 통제는 방문 전에 직접 확인하세요.",
+        "muted",
+      ),
+      links,
+    );
+  }
+  function eventCard(event) {
+    const item = make("article", undefined, "option");
+    const heading = make("div", undefined, "row");
+    heading.append(stamp(B.place(event.beach)), make("strong", event.name));
+    item.append(
+      heading,
+      make("p", event.place + " · " + event.info),
+      make("small", event.from + " ~ " + event.until + " · 공지 기준"),
+    );
+    const row = make("div", undefined, "row");
+    row.append(
+      link("공식 안내", event.url),
+      button(
+        "일정 추가",
+        () =>
+          stepDialog({
+            beach: event.beach,
+            event: event.id,
+            label: event.name,
+            start: event.times?.[0] ?? 18 * 60,
+            length: event.length,
+          }),
+        "plus",
+      ),
+    );
+    item.append(row);
+    return item;
+  }
+  function paintOptions() {
+    const events = B.events.filter((e) => B.applies(e, plan().day));
+    $("eventCount").textContent = String(events.length);
+    const options = $("options");
+    options.replaceChildren();
+    if (tab === "events") {
+      const label = make("label", "행사 날짜", "eventDate");
+      const date = make("input");
+      Object.assign(date, {
+        type: "date",
+        id: "eventDay",
+        value: plan().day,
+        min: "2000-01-01",
+        max: "2099-12-31",
+      });
+      date.onchange = $("day").onchange;
+      label.append(date);
+      options.append(label, make("p", "여행 날짜도 함께 변경됩니다.", "muted"));
+      options.append(
+        make(
+          "p",
+          "2026.12.12에 확인한 일부 행사입니다. 취소·변경 가능성이 있어 주최 측 공지를 확인하세요.",
+          "muted",
+        ),
+      );
+      if (!events.length)
+        options.append(
+          make(
+            "p",
+            "수첩에 등록된 행사가 없는 날짜예요. 부산시의 행사 목록에서 찾아보세요.",
+          ),
+        );
+      for (const e of events) options.append(eventCard(e));
+      options.append(
+        link("부산시 행사 달력", B.links.festival),
+        link("광안리 공연 공지", B.links.drone),
+      );
+    } else if (tab === "ideas") {
+      options.append(
+        make("h2", "가볍게 시작하는 세 코스"),
+        make(
+          "p",
+          "선택한 날짜로 새 수첩을 만듭니다. 머무는 시간과 이동 여유는 예시입니다.",
+          "muted",
+        ),
+      );
+      B.ideas.forEach((idea) => {
+        const card = make("article", undefined, "option");
+        const row = make("div", undefined, "row");
+        row.append(stamp(B.place(idea.id)), make("strong", idea.title));
+        card.append(
+          row,
+          make(
+            "p",
+            idea.steps.map((s) => B.clock(s[0]) + " " + s[2]).join(" → "),
+          ),
+          button(
+            "새 여행으로 시작",
+            () => newPlan(B.fromIdea(idea, plan().day)),
+            "arrow",
+          ),
+        );
+        options.append(card);
+      });
+    }
+  }
+  function paint() {
+    const p = plan(),
+      calc = B.calculate(p);
+    $("dateLabel").textContent =
+      p.day.slice(0, 4) + "년 " + B.dayText(p.day) + " · DAY TRIP";
+    $("name").textContent = p.title;
+    $("day").value = p.day;
+    $("meeting").replaceChildren(
+      button(
+        p.meeting || "만날 곳 정하기",
+        editTrip,
+        "pin",
+        p.meeting ? "where" : "unset",
+      ),
+    );
+    $("people").textContent = "확정 " + calc.people + "명";
+    $("count").textContent = p.steps.length + "곳";
+    $("mobileCount").textContent = p.steps.length;
+    $("sum").textContent = money(calc.total);
+    $("howMany").textContent = calc.people + "명 · 한 사람당";
+    $("split").textContent =
+      money(calc.share) + (calc.extra ? " · 남음 " + money(calc.extra) : "");
+    $("undo").disabled = !previous;
+    $("steps").replaceChildren();
+    $("blank").hidden = !!p.steps.length;
+    $("share").disabled = $("calendar").disabled = !p.steps.length;
+    p.steps.forEach((step, i) => {
+      const site = B.place(step.beach);
+      const li = make("li");
+      const el = button("", () => stepDialog(step), "", "stop");
+      const time = make("span", undefined, "time");
+      time.append(
+        make("strong", B.clock(step.start)),
+        make("small", B.endText(step)),
+      );
+      const info = make("span", undefined, "stopInfo");
+      info.append(
+        make("b", step.label),
+        make("small", site.name + " · " + step.length + "분"),
+      );
+      if (step.cost)
+        info.append(make("small", money(step.cost), "privateCost"));
+      if (step.memo)
+        info.append(make("span", "개인 메모 · " + step.memo, "memo"));
+      const event = B.eventFor(step.event);
+      if (event) info.append(make("small", event.place));
+      if (event && !B.applies(event, p.day))
+        info.append(make("span", "행사 기간 밖 · 날짜 확인", "noticeText"));
+      else if (event?.times && !event.times.includes(step.start))
+        info.append(make("span", "공연 시작 시각 확인", "noticeText"));
+      el.append(time, info, icon("pen"));
+      li.append(el);
+      const next = p.steps[i + 1];
+      if (next && step.beach !== next.beach) {
+        const gap = next.start - step.start - step.length;
+        li.append(make("span", "이동 여유 " + gap + "분 · 교통편 확인", "gap"));
+      }
+      $("steps").append(li);
+    });
+    paintCards();
+    paintOptions();
+    protection();
+  }
+  $("day").onchange = (e) => {
+    const date = e.target.value;
+    if (!mutate((p) => (p.day = date))) e.target.value = plan().day;
+  };
+  $("undo").onclick = () => {
+    if (!previous) return;
+    book = previous;
+    previous = null;
+    persist();
+    paint();
+    toast("직전 변경을 되돌렸어요.");
+  };
+  function field(parent, key, text, value, attrs = {}) {
+    const el = make("input");
+    el.type = "text";
+    el.id = key;
+    Object.assign(el, attrs);
+    el.value = value;
+    const label = make("label", text);
+    label.htmlFor = key;
+    label.append(el);
+    parent.append(label);
+    return el;
+  }
+  function select(parent, key, text, options, value) {
+    const el = make("select");
+    el.id = key;
+    for (const [v, title] of options) el.add(new Option(title, v));
+    el.value = value;
+    const label = make("label", text);
+    label.htmlFor = key;
+    label.append(el);
+    parent.append(label);
+    return el;
+  }
+  function saveForm(parent, text, action, del) {
+    const row = make("div", undefined, "row actions");
+    if (del) row.append(button("삭제", del, "trash", "danger"));
+    const submit = make("button", text, "primary");
+    submit.id = "confirm";
+    submit.type = "submit";
+    row.append(submit);
+    parent.append(row);
+    parent.onsubmit = (e) => {
+      e.preventDefault();
+      try {
+        action();
+      } catch (error) {
+        warn(error.message);
+      }
+    };
+  }
+  function editTrip() {
+    const p = plan();
+    const b = modal("여행 정보"),
+      form = make("form");
+    b.append(form);
+    const name = field(form, "title", "여행 이름", p.title, {
+      required: true,
+      maxLength: 42,
+    });
+    const date = field(form, "when", "여행 날짜", p.day, {
+      type: "date",
+      required: true,
+      min: "2000-01-01",
+      max: "2099-12-31",
+    });
+    const meeting = field(form, "where", "만날 곳 · 선택", p.meeting, {
+      maxLength: 95,
+      placeholder: "예) 광안역 5번 출구",
+    });
+    form.append(
+      make(
+        "p",
+        "이 정보는 초대장에 들어갑니다. 개인 연락처는 적지 마세요.",
+        "muted",
+      ),
+    );
+    saveForm(form, "여행 수정", () => {
+      if (
+        mutate((t) => {
+          t.title = name.value;
+          t.day = date.value;
+          t.meeting = meeting.value;
+        })
+      )
+        close();
+    });
+  }
+  $("editPlan").onclick = editTrip;
+  function stepDialog(seed = {}) {
+    const p = plan();
+    const current = seed.id;
+    const b = modal(current ? "일정 수정" : "일정 추가"),
+      form = make("form");
+    b.append(form);
+    const event = B.eventFor(seed.event);
+    const beach = select(
+      form,
+      "beach",
+      "해변",
+      B.beaches.map((b) => [b.id, b.name]),
+      seed.beach || p.steps.at(-1)?.beach || B.beaches[0].id,
+    );
+    const title = field(
+      form,
+      "action",
+      "일정 이름 · 초대장에 표시",
+      seed.label || "해변 산책",
+      { maxLength: 45, required: true },
+    );
+    const pair = make("div", undefined, "pair");
+    form.append(pair);
+    const length = seed.length || 60;
+    const time = field(
+      pair,
+      "time",
+      "시작 · 한국 시각",
+      B.clock(seed.start ?? B.nextSlot(p.steps, length)),
+      { type: "time", required: true },
+    );
+    const minutes = field(pair, "length", "머무는 시간 (분)", length, {
+      type: "number",
+      inputMode: "numeric",
+      min: 5,
+      max: 480,
+      step: 1,
+      required: true,
+    });
+    const hint = make("p", "", "muted");
+    form.append(hint);
+    const update = () => {
+      try {
+        const step = {
+          start: B.minutes(time.value),
+          length: Number(minutes.value),
+        };
+        hint.textContent =
+          B.dayText(p.day) +
+          " " +
+          time.value +
+          " ~ " +
+          B.endText(step) +
+          (step.start + step.length >= 1440 ? " · 자정 이후 종료" : "");
+      } catch {
+        hint.textContent = "시각을 확인하세요.";
+      }
+    };
+    time.oninput = minutes.oninput = update;
+    update();
+    if (event) {
+      form.append(
+        make("p", event.name + " · " + event.info),
+        link("주최 측 안내", event.url),
+      );
+      if (event.times) {
+        const choices = make("div", undefined, "chips");
+        event.times.forEach((n) =>
+          choices.append(
+            button(B.clock(n) + " 맞추기", () => {
+              time.value = B.clock(n);
+              update();
+            }),
+          ),
+        );
+        form.append(choices);
+      }
+    }
+    const cost = field(
+      form,
+      "cost",
+      "모두의 예상 경비 (원) · 비공개",
+      seed.cost || 0,
+      {
+        type: "number",
+        inputMode: "numeric",
+        min: 0,
+        max: 99999999,
+        step: 1,
+        required: true,
+      },
+    );
+    const memo = field(form, "memo", "개인 메모 · 비공개", seed.memo || "", {
+      maxLength: 140,
+      placeholder: "내 수첩과 개인 백업에만 남습니다",
+    });
+    saveForm(
+      form,
+      current ? "수정 완료" : "일정 담기",
+      () => {
+        const value = {
+          id: current || B.id(),
+          start: B.minutes(time.value),
+          length: +minutes.value,
+          label: title.value,
+          beach: beach.value,
+          memo: memo.value,
+          cost: +cost.value,
+          event: event?.beach === beach.value ? event.id : "",
+        };
+        const ok = mutate((t) => {
+          if (current)
+            t.steps = t.steps.map((s) => (s.id === current ? value : s));
+          else t.steps.push(value);
+        });
+        if (ok) {
+          close();
+          toast(current ? "일정을 수정했어요." : "내 일정에 담았어요.");
+        }
+      },
+      current
+        ? () => {
+            if (
+              mutate((t) => (t.steps = t.steps.filter((s) => s.id !== current)))
+            ) {
+              close();
+              toast("일정을 삭제했어요. 직전 변경을 취소할 수 있어요.");
+            }
+          }
+        : null,
+    );
+  }
+  $("append").onclick = () => stepDialog();
+  function partyDialog() {
+    const p = plan(),
+      calc = B.calculate(p);
+    const b = modal("동행자 · " + calc.people + "명 확정");
+    b.append(
+      make(
+        "p",
+        "나를 포함해 참석이 확정된 사람만 경비를 나눕니다. 답변은 직접 받아 이 기기에 기록하세요. 별명과 답변은 초대장에 들어가지 않습니다.",
+        "muted",
+      ),
+    );
+    const options = [
+      ["yes", "참석"],
+      ["maybe", "미정"],
+      ["no", "불참"],
+    ];
+    for (const g of p.guests) {
+      const row = make("div", undefined, "guest");
+      row.append(make("span", g.name));
+      const answer = make("select");
+      options.forEach(([v, n]) => answer.add(new Option(n, v)));
+      answer.value = g.answer;
+      label(answer, g.name + " 답변");
+      answer.onchange = () => {
+        if (
+          mutate(
+            (t) =>
+              (t.guests.find((person) => person.id === g.id).answer =
+                answer.value),
+          )
+        )
+          partyDialog();
+      };
+      const remove = button(
+        "",
+        () => {
+          if (
+            mutate(
+              (t) =>
+                (t.guests = t.guests.filter((person) => person.id !== g.id)),
+            )
+          )
+            partyDialog();
+        },
+        "trash",
+      );
+      label(remove, g.name + " 삭제");
+      row.append(answer, remove);
+      b.append(row);
+    }
+    const form = make("form");
+    const pair = make("div", undefined, "pair");
+    b.append(form);
+    form.append(pair);
+    const name = field(pair, "nickname", "별명", "", {
+      required: true,
+      maxLength: 18,
+      placeholder: "이름 대신 별명",
+    });
+    const answer = select(pair, "reply", "참석 여부", options, "maybe");
+    saveForm(form, "동행자 추가", () => {
+      if (
+        mutate((t) =>
+          t.guests.push({ id: B.id(), name: name.value, answer: answer.value }),
+        )
+      )
+        partyDialog();
+    });
+  }
+  $("guests").onclick = partyDialog;
+  function library() {
+    const b = modal("내 여행 · " + book.plans.length + "/" + B.TRIPS);
+    b.append(
+      button("새 여행 만들기", () => newPlan(B.newTrip()), "plus", "primary"),
+    );
+    for (const p of book.plans) {
+      const current = book.current === p.id;
+      const row = make("div", undefined, "entry");
+      const load = button("", () => {
+        if (!current) mutate((_, all) => (all.current = p.id), false);
+        close();
+        show(true);
+      });
+      load.append(
+        make("strong", p.title),
+        make(
+          "small",
+          p.day +
+            " · " +
+            p.steps.length +
+            "개 일정" +
+            (current ? " · 열림" : ""),
+        ),
+      );
+      const remove = button(
+        "",
+        () => {
+          if (
+            !confirm(
+              "이 여행과 메모를 지울까요? 먼저 개인 백업을 받을 수 있어요.",
+            )
+          )
+            return;
+          if (
+            mutate((_, all) => {
+              all.plans = all.plans.filter((other) => other.id !== p.id);
+              if (!all.plans.length) all.plans.push(B.newTrip());
+              if (current) all.current = all.plans[0].id;
+            })
+          )
+            library();
+        },
+        "trash",
+      );
+      label(remove, p.title + " 삭제");
+      row.append(load, remove);
+      b.append(row);
+    }
+    b.append(
+      make(
+        "p",
+        "이 브라우저에만 보관합니다. 기기를 바꾸기 전에 각 여행을 파일로 저장하세요.",
+        "muted",
+      ),
+    );
+  }
+  $("library").onclick = library;
+  function download(value, type, ext) {
+    const blob = new Blob([value], { type });
+    const a = make("a");
+    a.download =
+      plan().day + "-" + plan().title.replace(/[\\/:*?"<>|.]/gu, "_") + ext;
+    a.href = URL.createObjectURL(blob);
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 30000);
+  }
+  function savePrivate() {
+    download(
+      JSON.stringify(B.backup(plan())),
+      "application/json",
+      ".private.bada.json",
+    );
+  }
+  function saveInvite() {
+    download(
+      JSON.stringify(B.invite(plan())),
+      "application/json",
+      ".invite.bada.json",
+    );
+  }
+  function saveCalendar() {
+    try {
+      download(B.calendar(plan()), "text/calendar;charset=utf-8", ".ics");
+    } catch (error) {
+      warn(error.message);
+    }
+  }
+  $("calendar").onclick = saveCalendar;
+  function importPlan(trip, pub) {
+    const b = modal(pub ? "여행 초대장" : "개인 백업 확인");
+    const preview = make("pre", B.message(trip));
+    b.append(
+      preview,
+      make(
+        "p",
+        pub
+          ? "비용, 동행자와 개인 메모는 공유되지 않습니다."
+          : "개인 정보와 비용이 포함된 백업입니다.",
+        "muted",
+      ),
+    );
+    const options = make("div", undefined, "row");
+    options.append(
+      button("닫기", close),
+      button("새 여행으로 열기", () => newPlan(trip), "plus", "primary"),
+    );
+    b.append(options);
+  }
+  $("file").onchange = async (e) => {
+    const file = e.target.files[0];
+    e.target.value = "";
+    if (!file) return;
+    try {
+      if (file.size > 200000) throw Error();
+      const raw = JSON.parse(await file.text());
+      importPlan(B.restore(raw), raw.format === "bada-invite-v1");
+    } catch {
+      warn("열 수 없는 여행 파일입니다. 현재 수첩은 유지했습니다.");
+    }
+  };
+  function tools() {
+    const b = modal("저장 · 열기");
+    const buttons = make("div", undefined, "choices");
+    buttons.append(
+      button("초대장 또는 개인 백업 열기", () => $("file").click(), "file"),
+      button("현재 여행 개인 백업 · JSON", savePrivate, "down"),
+      button("일정 달력 저장 · ICS", saveCalendar, "calendar"),
+      button(
+        "공유용 일정 인쇄",
+        () => {
+          close();
+          window.print();
+        },
+        "printer",
+      ),
+    );
+    b.append(
+      buttons,
+      make(
+        "p",
+        "개인 백업은 비용·별명·답변·개인 메모를 포함한 평문 파일입니다. 달력과 인쇄에는 공개 일정과 만날 장소만 넣습니다.",
+        "muted",
+      ),
+    );
+  }
+  $("tools").onclick = tools;
+  function invitation() {
+    const p = plan();
+    if (!p.steps.length) {
+      toast("공유할 일정을 먼저 추가하세요.");
+      return;
+    }
+    const b = modal("여행 초대장");
+    const msg = B.message(p);
+    const preview = make("textarea");
+    preview.value = msg;
+    preview.readOnly = true;
+    preview.rows = Math.min(11, p.steps.length + 5);
+    label(preview, "초대장 내용");
+    b.append(preview);
+    const text = make(
+      "p",
+      "여행 이름, 만날 곳과 일정 이름은 공개됩니다. 비용, 별명과 개인 메모는 제외했습니다.",
+      "muted",
+    );
+    b.append(text);
+    const copy = async (value) => {
+      try {
+        await navigator.clipboard.writeText(value);
+        result.textContent = "복사했어요. 보낼 곳에 붙여 넣으세요.";
+      } catch {
+        preview.value = value;
+        preview.select();
+        result.textContent = "내용을 선택했어요. 기기에서 복사하세요.";
+      }
+    };
+    const buttons = make("div", undefined, "choices");
+    const result = make("p");
+    result.setAttribute("role", "status");
+    buttons.append(
+      button("초대 문구 복사", () => copy(msg), "copy", "primary"),
+      button("초대장 파일 저장 · JSON", saveInvite, "down"),
+    );
+    const shareURL = new URL(location.pathname, location.href);
+    shareURL.search = "";
+    shareURL.hash = "invite=" + B.fragment(p);
+    if (location.protocol.startsWith("http") && shareURL.href.length <= 7900) {
+      buttons.append(
+        button("초대 링크 복사", () => copy(shareURL.href), "share"),
+      );
+    }
+    if (typeof navigator.share === "function")
+      buttons.append(
+        button(
+          "기기 공유 메뉴",
+          () => navigator.share({ title: p.title, text: msg }).catch(() => {}),
+          "out",
+        ),
+      );
+    b.append(buttons, result);
+    b.append(
+      make(
+        "p",
+        "받은 분은 바다약속의 저장·열기에서 초대장 파일을 열 수 있어요. 모든 내용은 링크나 파일을 가진 사람이 읽을 수 있습니다.",
+        "muted",
+      ),
+    );
+    if (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname))
+      b.append(
+        make(
+          "p",
+          "이 링크는 이 기기에서만 열립니다. 다른 사람에게는 초대 문구나 파일을 전달하세요.",
+          "noticeText",
+        ),
+      );
+  }
+  $("invite").onclick = $("share").onclick = $("toInvite").onclick = invitation;
+  $("about").onclick = () => {
+    const b = modal("자료 출처 · 개인정보");
+    b.append(
+      make(
+        "p",
+        "부산광역시 해수욕장 현황, 비짓부산과 기장군의 교통·관광 정보, 부산시 및 주최 측 행사 공지를 2026.12.12에 확인해 요약했습니다. 해변별 안내와 행사 카드에 원문을 연결했습니다.",
+      ),
+    );
+    b.append(
+      link("부산시 해변 자료", B.links.city),
+      link("국민안전24 물놀이 행동요령", B.links.safety),
+    );
+    b.append(
+      make(
+        "p",
+        "행사는 일부만 수록합니다. 해변 날씨와 입수 가능 여부를 실시간으로 확인하지 않습니다. 현장 안내를 확인하고, 물에 빠진 사람을 보면 주위에 알리고 즉시 119로 신고하세요.",
+      ),
+    );
+    b.append(
+      make(
+        "p",
+        "여행과 동행 정보는 이 브라우저에 저장합니다. 별도 서버로 전송하지 않고 초대장을 자동으로 보내지도 않습니다. 외부 안내를 누르면 해당 사이트로 이동합니다.",
+      ),
+    );
+    b.append(
+      make(
+        "p",
+        "내 여행에서 개별 수첩을 지울 수 있습니다. 전체 삭제는 브라우저의 사이트 데이터 삭제를 이용하세요. 내려받은 파일은 별도로 관리하세요.",
+      ),
+    );
+  };
+  $("official").append(
+    link("기상특보", B.links.warning),
+    link("해상 예보", B.links.sea),
+    link("국민안전24", B.links.safety),
+  );
+  function receive() {
+    if (!location.hash.startsWith("#invite=")) return;
+    const fragment = location.hash.slice(8);
+    try {
+      history.replaceState(null, "", location.pathname + location.search);
+    } catch {}
+    try {
+      importPlan(B.parseLink(fragment), true);
+    } catch {
+      toast("초대 링크가 올바르지 않아요. 초대장 파일로 다시 열어 보세요.");
+    }
+  }
+  window.addEventListener("hashchange", receive);
+  paint();
+  receive();
+})();
+
+</script>
+</body>
+</html>
